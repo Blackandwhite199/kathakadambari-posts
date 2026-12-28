@@ -1,38 +1,708 @@
 {
   "site": "https://kathakadambari.in",
+  "version": "1.1",
   "updated_at": "2026-12-28",
+  "total_posts": 140,
   "posts": [
-    {"folder": "posts/acharya-pra-ke-atre-biography-books-marathi", "slug": "acharya-pra-ke-atre-biography-books-marathi"},
-    {"folder": "posts/akbar-birbal-khichdi-ki-kahani", "slug": "akbar-birbal-khichdi-ki-kahani"},
-    {"folder": "posts/akbar-birbal-kauve-ki-ginti", "slug": "akbar-birbal-kauve-ki-ginti"},
-    {"folder": "posts/tenali-raman-billiyon-aur-doodh-ki-kahani", "slug": "tenali-raman-billiyon-aur-doodh-ki-kahani"},
-    {"folder": "posts/mulla-nasruddin-kheer-aur-mehman", "slug": "mulla-nasruddin-kheer-aur-mehman"},
-    {"folder": "posts/panchatantra-bandar-aur-magarmach-hindi", "slug": "panchatantra-bandar-aur-magarmach-hindi"},
-    {"folder": "posts/panchatantra-chatur-khargosh-aur-sher", "slug": "panchatantra-chatur-khargosh-aur-sher"},
-    {"folder": "posts/sinhasan-battisi-pratham-putli-ratnamanjari", "slug": "sinhasan-battisi-pratham-putli-ratnamanjari"},
-    {"folder": "posts/alibaba-aur-chalis-chor-sampurna-kahani", "slug": "alibaba-aur-chalis-chor-sampurna-kahani"},
-    {"folder": "posts/sindbad-jahaji-ki-pehli-samudri-yatra", "slug": "sindbad-jahaji-ki-pehli-samudri-yatra"},
-    {"folder": "posts/mazhi-aai-marathi-nibandh-school-students", "slug": "mazhi-aai-marathi-nibandh-school-students"},
-    {"folder": "posts/paryavaran-sanrakshan-marathi-nibandh", "slug": "paryavaran-sanrakshan-marathi-nibandh"},
-    {"folder": "posts/maza-avadta-san-diwali-marathi-nibandh", "slug": "maza-avadta-san-diwali-marathi-nibandh"},
-    {"folder": "posts/alibaba-ani-chalis-chor-bhag-1-marathi", "slug": "alibaba-ani-chalis-chor-bhag-1-marathi"},
-    {"folder": "posts/alibaba-ani-chalis-chor-bhag-2-marathi", "slug": "alibaba-ani-chalis-chor-bhag-2-marathi"},
-    {"folder": "posts/alibaba-ani-chalis-chor-bhag-3-marathi", "slug": "alibaba-ani-chalis-chor-bhag-3-marathi"},
-    {"folder": "posts/alibaba-ani-chalis-chor-bhag-4-marathi", "slug": "alibaba-ani-chalis-chor-bhag-4-marathi"},
-    {"folder": "posts/sindbad-safar-1-marathi", "slug": "sindbad-safar-1-marathi"},
-    {"folder": "posts/sindbad-safar-2-marathi", "slug": "sindbad-safar-2-marathi"},
-    {"folder": "posts/vikram-vetal-katha-1-marathi", "slug": "vikram-vetal-katha-1-marathi"},
-    {"folder": "posts/vikram-vetal-katha-2-marathi", "slug": "vikram-vetal-katha-2-marathi"},
-    {"folder": "posts/vikram-betal-katha-1-hindi", "slug": "vikram-betal-katha-1-hindi"},
-    {"folder": "posts/vikram-betal-katha-2-hindi", "slug": "vikram-betal-katha-2-hindi"},
-    {"folder": "posts/sindbad-safar-3-marathi", "slug": "sindbad-safar-3-marathi"},
-    {"folder": "posts/sindbad-safar-4-marathi", "slug": "sindbad-safar-4-marathi"},
-    {"folder": "posts/sindbad-safar-5-marathi", "slug": "sindbad-safar-5-marathi"},
-    {"folder": "posts/sindbad-safar-6-marathi", "slug": "sindbad-safar-6-marathi"},
-    {"folder": "posts/sindbad-safar-7-marathi", "slug": "sindbad-safar-7-marathi"},
-    {"folder": "posts/vikram-vetal-katha-3-marathi", "slug": "vikram-vetal-katha-3-marathi"},
-    {"folder": "posts/vikram-vetal-katha-4-marathi", "slug": "vikram-vetal-katha-4-marathi"},
-    {"folder": "posts/vikram-betal-katha-3-hindi", "slug": "vikram-betal-katha-3-hindi"},
-    {"folder": "posts/vikram-betal-katha-4-hindi", "slug": "vikram-betal-katha-4-hindi"}
+    {
+      "folder": "posts/acharya-pra-ke-atre-biography-books-marathi",
+      "slug": "acharya-pra-ke-atre-biography-books-marathi",
+      "rev": "fbff3cd5ccdd"
+    },
+    {
+      "folder": "posts/akbar-birbal-khichdi-ki-kahani",
+      "slug": "akbar-birbal-khichdi-ki-kahani",
+      "rev": "65998efd016e"
+    },
+    {
+      "folder": "posts/akbar-birbal-kauve-ki-ginti",
+      "slug": "akbar-birbal-kauve-ki-ginti",
+      "rev": "3793c6f52f8e"
+    },
+    {
+      "folder": "posts/tenali-raman-billiyon-aur-doodh-ki-kahani",
+      "slug": "tenali-raman-billiyon-aur-doodh-ki-kahani",
+      "rev": "ad7e91d0b4f3"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-kheer-aur-mehman",
+      "slug": "mulla-nasruddin-kheer-aur-mehman",
+      "rev": "52dcf1fcd310"
+    },
+    {
+      "folder": "posts/panchatantra-bandar-aur-magarmach-hindi",
+      "slug": "panchatantra-bandar-aur-magarmach-hindi",
+      "rev": "53f6216998ae"
+    },
+    {
+      "folder": "posts/panchatantra-chatur-khargosh-aur-sher",
+      "slug": "panchatantra-chatur-khargosh-aur-sher",
+      "rev": "2c7eed5f9368"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-pratham-putli-ratnamanjari",
+      "slug": "sinhasan-battisi-pratham-putli-ratnamanjari",
+      "rev": "4631c9b7b4f3"
+    },
+    {
+      "folder": "posts/alibaba-aur-chalis-chor-sampurna-kahani",
+      "slug": "alibaba-aur-chalis-chor-sampurna-kahani",
+      "rev": "06be04726d24"
+    },
+    {
+      "folder": "posts/sindbad-jahaji-ki-pehli-samudri-yatra",
+      "slug": "sindbad-jahaji-ki-pehli-samudri-yatra",
+      "rev": "0bd29b796dff"
+    },
+    {
+      "folder": "posts/mazhi-aai-marathi-nibandh-school-students",
+      "slug": "mazhi-aai-marathi-nibandh-school-students",
+      "rev": "f96f0ef36260"
+    },
+    {
+      "folder": "posts/paryavaran-sanrakshan-marathi-nibandh",
+      "slug": "paryavaran-sanrakshan-marathi-nibandh",
+      "rev": "40ddb076e452"
+    },
+    {
+      "folder": "posts/maza-avadta-san-diwali-marathi-nibandh",
+      "slug": "maza-avadta-san-diwali-marathi-nibandh",
+      "rev": "4b2e9131a9a5"
+    },
+    {
+      "folder": "posts/alibaba-ani-chalis-chor-bhag-1-marathi",
+      "slug": "alibaba-ani-chalis-chor-bhag-1-marathi",
+      "rev": "03b2653c2a9e"
+    },
+    {
+      "folder": "posts/alibaba-ani-chalis-chor-bhag-2-marathi",
+      "slug": "alibaba-ani-chalis-chor-bhag-2-marathi",
+      "rev": "bbab2154c6dd"
+    },
+    {
+      "folder": "posts/alibaba-ani-chalis-chor-bhag-3-marathi",
+      "slug": "alibaba-ani-chalis-chor-bhag-3-marathi",
+      "rev": "eca59dd36563"
+    },
+    {
+      "folder": "posts/alibaba-ani-chalis-chor-bhag-4-marathi",
+      "slug": "alibaba-ani-chalis-chor-bhag-4-marathi",
+      "rev": "32980942261e"
+    },
+    {
+      "folder": "posts/sindbad-safar-1-marathi",
+      "slug": "sindbad-safar-1-marathi",
+      "rev": "b422bbb6efc2"
+    },
+    {
+      "folder": "posts/sindbad-safar-2-marathi",
+      "slug": "sindbad-safar-2-marathi",
+      "rev": "0be8de4a81d0"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-1-marathi",
+      "slug": "vikram-vetal-katha-1-marathi",
+      "rev": "35eef0d2c749"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-2-marathi",
+      "slug": "vikram-vetal-katha-2-marathi",
+      "rev": "ec1e84cfc8b2"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-1-hindi",
+      "slug": "vikram-betal-katha-1-hindi",
+      "rev": "78c65efe7d42"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-2-hindi",
+      "slug": "vikram-betal-katha-2-hindi",
+      "rev": "7bc5536e522c"
+    },
+    {
+      "folder": "posts/sindbad-safar-3-marathi",
+      "slug": "sindbad-safar-3-marathi",
+      "rev": "ecd21c3a26e3"
+    },
+    {
+      "folder": "posts/sindbad-safar-4-marathi",
+      "slug": "sindbad-safar-4-marathi",
+      "rev": "da4ab182d611"
+    },
+    {
+      "folder": "posts/sindbad-safar-5-marathi",
+      "slug": "sindbad-safar-5-marathi",
+      "rev": "a443b8c3efd2"
+    },
+    {
+      "folder": "posts/sindbad-safar-6-marathi",
+      "slug": "sindbad-safar-6-marathi",
+      "rev": "32f488d82c0f"
+    },
+    {
+      "folder": "posts/sindbad-safar-7-marathi",
+      "slug": "sindbad-safar-7-marathi",
+      "rev": "a4c1988d81b5"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-3-marathi",
+      "slug": "vikram-vetal-katha-3-marathi",
+      "rev": "0bbd953afb46"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-4-marathi",
+      "slug": "vikram-vetal-katha-4-marathi",
+      "rev": "0bd3c17cdc6d"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-3-hindi",
+      "slug": "vikram-betal-katha-3-hindi",
+      "rev": "a2e42e83a1f0"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-4-hindi",
+      "slug": "vikram-betal-katha-4-hindi",
+      "rev": "ca4c122a9c65"
+    },
+    {
+      "folder": "posts/akbar-birbal-sabse-bada-hathiyar",
+      "slug": "akbar-birbal-sabse-bada-hathiyar",
+      "rev": "40d4bb35434e"
+    },
+    {
+      "folder": "posts/akbar-birbal-chatur-chitra",
+      "slug": "akbar-birbal-chatur-chitra",
+      "rev": "a02f80ed9b04"
+    },
+    {
+      "folder": "posts/akbar-birbal-tota-mar-gaya",
+      "slug": "akbar-birbal-tota-mar-gaya",
+      "rev": "be2b634aa228"
+    },
+    {
+      "folder": "posts/akbar-birbal-chor-ki-dadhi-mein-tinka",
+      "slug": "akbar-birbal-chor-ki-dadhi-mein-tinka",
+      "rev": "1814772f2228"
+    },
+    {
+      "folder": "posts/akbar-birbal-heere-ki-chori",
+      "slug": "akbar-birbal-heere-ki-chori",
+      "rev": "ed7da25f6f69"
+    },
+    {
+      "folder": "posts/akbar-birbal-khwab-ka-matlab",
+      "slug": "akbar-birbal-khwab-ka-matlab",
+      "rev": "3c0df5d152b1"
+    },
+    {
+      "folder": "posts/akbar-birbal-teen-sawal",
+      "slug": "akbar-birbal-teen-sawal",
+      "rev": "c751ace48de9"
+    },
+    {
+      "folder": "posts/akbar-birbal-duniya-ka-sabse-pyara",
+      "slug": "akbar-birbal-duniya-ka-sabse-pyara",
+      "rev": "32ba70a528cd"
+    },
+    {
+      "folder": "posts/akbar-birbal-uble-beej",
+      "slug": "akbar-birbal-uble-beej",
+      "rev": "fb05ee0b5968"
+    },
+    {
+      "folder": "posts/akbar-birbal-sone-ka-khet",
+      "slug": "akbar-birbal-sone-ka-khet",
+      "rev": "3e2a77e345f1"
+    },
+    {
+      "folder": "posts/tenali-raman-ghode-ki-chori",
+      "slug": "tenali-raman-ghode-ki-chori",
+      "rev": "cf6b06a0c759"
+    },
+    {
+      "folder": "posts/tenali-raman-garam-lohe-ke-daag",
+      "slug": "tenali-raman-garam-lohe-ke-daag",
+      "rev": "e8a4c9550d77"
+    },
+    {
+      "folder": "posts/tenali-raman-sone-ke-aam",
+      "slug": "tenali-raman-sone-ke-aam",
+      "rev": "46390aef02bb"
+    },
+    {
+      "folder": "posts/tenali-raman-sabse-bada-moorkh",
+      "slug": "tenali-raman-sabse-bada-moorkh",
+      "rev": "5ffa4c27dbc3"
+    },
+    {
+      "folder": "posts/tenali-raman-baingan-ki-sabzi",
+      "slug": "tenali-raman-baingan-ki-sabzi",
+      "rev": "769556307122"
+    },
+    {
+      "folder": "posts/tenali-raman-nakli-sadhu",
+      "slug": "tenali-raman-nakli-sadhu",
+      "rev": "3387f3896fcd"
+    },
+    {
+      "folder": "posts/tenali-raman-kaali-maa-ka-var",
+      "slug": "tenali-raman-kaali-maa-ka-var",
+      "rev": "d98b13caf3bd"
+    },
+    {
+      "folder": "posts/tenali-raman-gali-ka-khazana",
+      "slug": "tenali-raman-gali-ka-khazana",
+      "rev": "38c3fcbd68ee"
+    },
+    {
+      "folder": "posts/tenali-raman-kue-ki-shaadi",
+      "slug": "tenali-raman-kue-ki-shaadi",
+      "rev": "5578a1bdc74b"
+    },
+    {
+      "folder": "posts/tenali-raman-aadhi-tasveer",
+      "slug": "tenali-raman-aadhi-tasveer",
+      "rev": "f23fa0e54d5d"
+    },
+    {
+      "folder": "posts/tenali-raman-swarg-ka-sandesh",
+      "slug": "tenali-raman-swarg-ka-sandesh",
+      "rev": "ce63fe81ecc3"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-gadha-ginna",
+      "slug": "mulla-nasruddin-gadha-ginna",
+      "rev": "f3db97842c43"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-andhere-mein-chabi",
+      "slug": "mulla-nasruddin-andhere-mein-chabi",
+      "rev": "530df67cb9ae"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-shorbe-ka-shorba",
+      "slug": "mulla-nasruddin-shorbe-ka-shorba",
+      "rev": "457f790a3875"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-patila-aur-bachha",
+      "slug": "mulla-nasruddin-patila-aur-bachha",
+      "rev": "ed9e4cfe1a3b"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-chaand-ya-suraj",
+      "slug": "mulla-nasruddin-chaand-ya-suraj",
+      "rev": "9ac7da78a31a"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-khet-ka-khazana",
+      "slug": "mulla-nasruddin-khet-ka-khazana",
+      "rev": "2f0045c1baa0"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-duniya-ka-kendra",
+      "slug": "mulla-nasruddin-duniya-ka-kendra",
+      "rev": "7c45ee6cff1b"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-khamosh-bhashan",
+      "slug": "mulla-nasruddin-khamosh-bhashan",
+      "rev": "125c1cefc420"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-galti-ka-insaf",
+      "slug": "mulla-nasruddin-galti-ka-insaf",
+      "rev": "3a8c9c3b194d"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-sapne-ke-coins",
+      "slug": "mulla-nasruddin-sapne-ke-coins",
+      "rev": "9ea73e5c151e"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-akhrot-aur-tarbooz",
+      "slug": "mulla-nasruddin-akhrot-aur-tarbooz",
+      "rev": "ecebd79065a9"
+    },
+    {
+      "folder": "posts/panchatantra-pyasa-kauva",
+      "slug": "panchatantra-pyasa-kauva",
+      "rev": "89109df88ecd"
+    },
+    {
+      "folder": "posts/panchatantra-bandar-aur-topiwala",
+      "slug": "panchatantra-bandar-aur-topiwala",
+      "rev": "76c99eec6c4c"
+    },
+    {
+      "folder": "posts/panchatantra-kachua-aur-khargosh",
+      "slug": "panchatantra-kachua-aur-khargosh",
+      "rev": "1473029c5129"
+    },
+    {
+      "folder": "posts/panchatantra-lomdi-aur-angoor",
+      "slug": "panchatantra-lomdi-aur-angoor",
+      "rev": "3ee3ee3e4633"
+    },
+    {
+      "folder": "posts/panchatantra-sher-aur-chuha",
+      "slug": "panchatantra-sher-aur-chuha",
+      "rev": "00fe7fa5e96e"
+    },
+    {
+      "folder": "posts/panchatantra-do-hans-aur-kachua",
+      "slug": "panchatantra-do-hans-aur-kachua",
+      "rev": "67d001284814"
+    },
+    {
+      "folder": "posts/panchatantra-kauva-aur-kala-saap",
+      "slug": "panchatantra-kauva-aur-kala-saap",
+      "rev": "7542a56ffd58"
+    },
+    {
+      "folder": "posts/panchatantra-chaar-mitra",
+      "slug": "panchatantra-chaar-mitra",
+      "rev": "c9ade533e9a9"
+    },
+    {
+      "folder": "posts/panchatantra-murkh-brahman-aur-bhed",
+      "slug": "panchatantra-murkh-brahman-aur-bhed",
+      "rev": "8ca081f0a180"
+    },
+    {
+      "folder": "posts/panchatantra-neele-rang-ka-siyar",
+      "slug": "panchatantra-neele-rang-ka-siyar",
+      "rev": "58db9f2ad5ff"
+    },
+    {
+      "folder": "posts/panchatantra-lachi-sher-aur-kangan",
+      "slug": "panchatantra-lachi-sher-aur-kangan",
+      "rev": "e08fb0989b66"
+    },
+    {
+      "folder": "posts/panchatantra-saap-aur-mendhak",
+      "slug": "panchatantra-saap-aur-mendhak",
+      "rev": "738ae266fe0c"
+    },
+    {
+      "folder": "posts/panchatantra-murkh-bandar-aur-keel",
+      "slug": "panchatantra-murkh-bandar-aur-keel",
+      "rev": "9852e0941a03"
+    },
+    {
+      "folder": "posts/panchatantra-do-billiyan-aur-bandar",
+      "slug": "panchatantra-do-billiyan-aur-bandar",
+      "rev": "0be24e8c23ac"
+    },
+    {
+      "folder": "posts/panchatantra-sone-ka-anda-dene-wali-murgi",
+      "slug": "panchatantra-sone-ka-anda-dene-wali-murgi",
+      "rev": "51e383850135"
+    },
+    {
+      "folder": "posts/panchatantra-bhediya-aaya-re",
+      "slug": "panchatantra-bhediya-aaya-re",
+      "rev": "127189e792a7"
+    },
+    {
+      "folder": "posts/panchatantra-gadha-aur-sher-ki-khaal",
+      "slug": "panchatantra-gadha-aur-sher-ki-khaal",
+      "rev": "24c319c8f240"
+    },
+    {
+      "folder": "posts/panchatantra-chidiya-aur-samudra",
+      "slug": "panchatantra-chidiya-aur-samudra",
+      "rev": "15723ece1cd4"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-2-chitralekha",
+      "slug": "sinhasan-battisi-putli-2-chitralekha",
+      "rev": "1dbd97850f16"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-3-chandrakala",
+      "slug": "sinhasan-battisi-putli-3-chandrakala",
+      "rev": "d25ae66825c0"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-4-kaamkandala",
+      "slug": "sinhasan-battisi-putli-4-kaamkandala",
+      "rev": "a60882d6dbf8"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-5-leelavati",
+      "slug": "sinhasan-battisi-putli-5-leelavati",
+      "rev": "695058783cd9"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-6-ravibhama",
+      "slug": "sinhasan-battisi-putli-6-ravibhama",
+      "rev": "b72b18026aad"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-7-kaumudi",
+      "slug": "sinhasan-battisi-putli-7-kaumudi",
+      "rev": "82da1b7c32b8"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-8-pushpavati",
+      "slug": "sinhasan-battisi-putli-8-pushpavati",
+      "rev": "b34dd9a88456"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-9-madhumalti",
+      "slug": "sinhasan-battisi-putli-9-madhumalti",
+      "rev": "e330a5d955ae"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-10-prabhavati",
+      "slug": "sinhasan-battisi-putli-10-prabhavati",
+      "rev": "bb6c6df3bed7"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-11-trilochani",
+      "slug": "sinhasan-battisi-putli-11-trilochani",
+      "rev": "90955633d4cd"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-12-padmavati",
+      "slug": "sinhasan-battisi-putli-12-padmavati",
+      "rev": "cbab2027a73a"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-13-kirtimati",
+      "slug": "sinhasan-battisi-putli-13-kirtimati",
+      "rev": "ccb84cfc1b75"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-14-sunayana",
+      "slug": "sinhasan-battisi-putli-14-sunayana",
+      "rev": "5c94b4c646f1"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-15-sundarvati",
+      "slug": "sinhasan-battisi-putli-15-sundarvati",
+      "rev": "f36f39d73066"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-16-satyavati",
+      "slug": "sinhasan-battisi-putli-16-satyavati",
+      "rev": "41aac959314f"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-17-vidyavati",
+      "slug": "sinhasan-battisi-putli-17-vidyavati",
+      "rev": "ef000b1ab8d5"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-18-taravati",
+      "slug": "sinhasan-battisi-putli-18-taravati",
+      "rev": "ff37b7b37a4c"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-19-rooprekha",
+      "slug": "sinhasan-battisi-putli-19-rooprekha",
+      "rev": "105a78b326ac"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-20-gyanvati",
+      "slug": "sinhasan-battisi-putli-20-gyanvati",
+      "rev": "a053b2d969ef"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-21-chandrajyoti",
+      "slug": "sinhasan-battisi-putli-21-chandrajyoti",
+      "rev": "8b53d724a5e9"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-22-anurodhvati",
+      "slug": "sinhasan-battisi-putli-22-anurodhvati",
+      "rev": "a5f8036178bf"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-23-dharmavati",
+      "slug": "sinhasan-battisi-putli-23-dharmavati",
+      "rev": "bab16a220efe"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-24-karunavati",
+      "slug": "sinhasan-battisi-putli-24-karunavati",
+      "rev": "bf4076258f1f"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-25-trinetri",
+      "slug": "sinhasan-battisi-putli-25-trinetri",
+      "rev": "09bcf380d11e"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-26-mriganayani",
+      "slug": "sinhasan-battisi-putli-26-mriganayani",
+      "rev": "0db458c5ac88"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-27-malayavati",
+      "slug": "sinhasan-battisi-putli-27-malayavati",
+      "rev": "cca4c3f26acf"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-28-vaidehi",
+      "slug": "sinhasan-battisi-putli-28-vaidehi",
+      "rev": "0c76011f30ca"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-29-manohari",
+      "slug": "sinhasan-battisi-putli-29-manohari",
+      "rev": "23a82ce1d671"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-30-jayanthi",
+      "slug": "sinhasan-battisi-putli-30-jayanthi",
+      "rev": "a8f7eb4a2657"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-31-kamalavati",
+      "slug": "sinhasan-battisi-putli-31-kamalavati",
+      "rev": "b6211e633bd4"
+    },
+    {
+      "folder": "posts/sinhasan-battisi-putli-32-kausalyadevi",
+      "slug": "sinhasan-battisi-putli-32-kausalyadevi",
+      "rev": "4f1c689fe049"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-5-marathi",
+      "slug": "vikram-vetal-katha-5-marathi",
+      "rev": "8dd67fd909a5"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-6-marathi",
+      "slug": "vikram-vetal-katha-6-marathi",
+      "rev": "96ce20840216"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-7-marathi",
+      "slug": "vikram-vetal-katha-7-marathi",
+      "rev": "c4a1726a6441"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-8-marathi",
+      "slug": "vikram-vetal-katha-8-marathi",
+      "rev": "a8a9747b388f"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-9-marathi",
+      "slug": "vikram-vetal-katha-9-marathi",
+      "rev": "08e15f982a7e"
+    },
+    {
+      "folder": "posts/vikram-vetal-katha-10-marathi",
+      "slug": "vikram-vetal-katha-10-marathi",
+      "rev": "629c743f9533"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-5-hindi",
+      "slug": "vikram-betal-katha-5-hindi",
+      "rev": "04dfd5d3f91a"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-6-hindi",
+      "slug": "vikram-betal-katha-6-hindi",
+      "rev": "94b95e57005f"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-7-hindi",
+      "slug": "vikram-betal-katha-7-hindi",
+      "rev": "2c73f3885d04"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-8-hindi",
+      "slug": "vikram-betal-katha-8-hindi",
+      "rev": "3066211dabde"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-9-hindi",
+      "slug": "vikram-betal-katha-9-hindi",
+      "rev": "59a27613200c"
+    },
+    {
+      "folder": "posts/vikram-betal-katha-10-hindi",
+      "slug": "vikram-betal-katha-10-hindi",
+      "rev": "4b586701da6c"
+    },
+    {
+      "folder": "posts/mazhi-shala-marathi-nibandh",
+      "slug": "mazhi-shala-marathi-nibandh",
+      "rev": "3befa56a1db9"
+    },
+    {
+      "folder": "posts/mazhe-aavadte-shikshak-marathi-nibandh",
+      "slug": "mazhe-aavadte-shikshak-marathi-nibandh",
+      "rev": "fed8828a4a34"
+    },
+    {
+      "folder": "posts/maza-avadta-khel-cricket-marathi-nibandh",
+      "slug": "maza-avadta-khel-cricket-marathi-nibandh",
+      "rev": "04ef4fb008a5"
+    },
+    {
+      "folder": "posts/vidnyan-shapk-ki-vardan-marathi-nibandh",
+      "slug": "vidnyan-shapk-ki-vardan-marathi-nibandh",
+      "rev": "5312dddf0db8"
+    },
+    {
+      "folder": "posts/mobile-fone-che-fayde-tote-marathi-nibandh",
+      "slug": "mobile-fone-che-fayde-tote-marathi-nibandh",
+      "rev": "499cd9149415"
+    },
+    {
+      "folder": "posts/pani-bachva-jeevan-bachva-marathi-nibandh",
+      "slug": "pani-bachva-jeevan-bachva-marathi-nibandh",
+      "rev": "688976338f7c"
+    },
+    {
+      "folder": "posts/swachh-bharat-abhiyan-marathi-nibandh",
+      "slug": "swachh-bharat-abhiyan-marathi-nibandh",
+      "rev": "78fb6da20f2e"
+    },
+    {
+      "folder": "posts/me-pustak-boltoy-marathi-nibandh",
+      "slug": "me-pustak-boltoy-marathi-nibandh",
+      "rev": "f4612c4ee0da"
+    },
+    {
+      "folder": "posts/me-zad-boltoy-marathi-nibandh",
+      "slug": "me-zad-boltoy-marathi-nibandh",
+      "rev": "abdd1c6c9a41"
+    },
+    {
+      "folder": "posts/me-nadi-boltey-marathi-nibandh",
+      "slug": "me-nadi-boltey-marathi-nibandh",
+      "rev": "cc604e083bc5"
+    },
+    {
+      "folder": "posts/chhatrapati-shivaji-maharaj-marathi-nibandh",
+      "slug": "chhatrapati-shivaji-maharaj-marathi-nibandh",
+      "rev": "840e0ccc4623"
+    },
+    {
+      "folder": "posts/dr-babasaheb-ambedkar-marathi-nibandh",
+      "slug": "dr-babasaheb-ambedkar-marathi-nibandh",
+      "rev": "62c5d2f407be"
+    },
+    {
+      "folder": "posts/savitribai-phule-marathi-nibandh",
+      "slug": "savitribai-phule-marathi-nibandh",
+      "rev": "0be22aed42d0"
+    },
+    {
+      "folder": "posts/swatantryadin-15-august-marathi-nibandh",
+      "slug": "swatantryadin-15-august-marathi-nibandh",
+      "rev": "fd44320b0e43"
+    },
+    {
+      "folder": "posts/mazhe-desh-bharat-marathi-nibandh",
+      "slug": "mazhe-desh-bharat-marathi-nibandh",
+      "rev": "cba914e2f673"
+    }
   ]
 }
