@@ -2,7 +2,13 @@
   "done": [
     "akbar-birbal-khichdi-ki-kahani",
     "akbar-birbal-kauve-ki-ginti",
-    "tenali-raman-billiyon-aur-doodh-ki-kahani"
+    "tenali-raman-billiyon-aur-doodh-ki-kahani",
+    "mulla-nasruddin-kheer-aur-mehman",
+    "panchatantra-bandar-aur-magarmach-hindi",
+    "panchatantra-chatur-khargosh-aur-sher",
+    "sinhasan-battisi-pratham-putli-ratnamanjari",
+    "alibaba-aur-chalis-chor-sampurna-kahani",
+    "sindbad-jahaji-ki-pehli-samudri-yatra"
   ],
   "batch_history": [
     {
@@ -19,6 +25,17 @@
         "akbar-birbal-khichdi-ki-kahani",
         "akbar-birbal-kauve-ki-ginti",
         "tenali-raman-billiyon-aur-doodh-ki-kahani"
+      ]
+    },
+    {
+      "date": "2026-12-30T10:52:23",
+      "slugs": [
+        "mulla-nasruddin-kheer-aur-mehman",
+        "panchatantra-bandar-aur-magarmach-hindi",
+        "panchatantra-chatur-khargosh-aur-sher",
+        "sinhasan-battisi-pratham-putli-ratnamanjari",
+        "alibaba-aur-chalis-chor-sampurna-kahani",
+        "sindbad-jahaji-ki-pehli-samudri-yatra"
       ]
     }
   ]
