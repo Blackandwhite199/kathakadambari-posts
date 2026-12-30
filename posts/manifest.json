@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "total": 500,
+  "version": "3.0",
+  "total": 1000,
   "posts": [
     {
       "folder": "posts/acharya-pra-ke-atre-biography-books-marathi",
@@ -2510,6 +2510,2506 @@
       "folder": "posts/vikram-vetal-katha-25-marathi",
       "slug": "vikram-vetal-katha-25-marathi",
       "rev": "531b0cb64139"
+    },
+    {
+      "folder": "posts/akbar-birbal-aalsi-naukar-aur-kafila",
+      "slug": "akbar-birbal-aalsi-naukar-aur-kafila",
+      "rev": "7608263ead04"
+    },
+    {
+      "folder": "posts/akbar-birbal-aasmaan-mein-taare",
+      "slug": "akbar-birbal-aasmaan-mein-taare",
+      "rev": "624ae9ccef34"
+    },
+    {
+      "folder": "posts/akbar-birbal-baingan-ki-tareef",
+      "slug": "akbar-birbal-baingan-ki-tareef",
+      "rev": "b94d8548780e"
+    },
+    {
+      "folder": "posts/akbar-birbal-bina-namak-bhoj",
+      "slug": "akbar-birbal-bina-namak-bhoj",
+      "rev": "4af4089becb1"
+    },
+    {
+      "folder": "posts/akbar-birbal-buddhe-kisan-ka-aam",
+      "slug": "akbar-birbal-buddhe-kisan-ka-aam",
+      "rev": "a81a388c505c"
+    },
+    {
+      "folder": "posts/akbar-birbal-chaandi-ka-kalam",
+      "slug": "akbar-birbal-chaandi-ka-kalam",
+      "rev": "fb13ad8aabe0"
+    },
+    {
+      "folder": "posts/akbar-birbal-cheeni-aur-ret",
+      "slug": "akbar-birbal-cheeni-aur-ret",
+      "rev": "5dbec23742cf"
+    },
+    {
+      "folder": "posts/akbar-birbal-chup-darbari-ka-rahasya",
+      "slug": "akbar-birbal-chup-darbari-ka-rahasya",
+      "rev": "213bb60b9c95"
+    },
+    {
+      "folder": "posts/akbar-birbal-darbar-ki-deewar",
+      "slug": "akbar-birbal-darbar-ki-deewar",
+      "rev": "be9bcbc43aee"
+    },
+    {
+      "folder": "posts/akbar-birbal-dhobi-ka-gadha",
+      "slug": "akbar-birbal-dhobi-ka-gadha",
+      "rev": "446b0cc4af59"
+    },
+    {
+      "folder": "posts/akbar-birbal-do-gathari-ruai",
+      "slug": "akbar-birbal-do-gathari-ruai",
+      "rev": "b40ee5f76018"
+    },
+    {
+      "folder": "posts/akbar-birbal-duniya-ki-beech",
+      "slug": "akbar-birbal-duniya-ki-beech",
+      "rev": "5d5d9bcd25a9"
+    },
+    {
+      "folder": "posts/akbar-birbal-ek-haath-ki-taali",
+      "slug": "akbar-birbal-ek-haath-ki-taali",
+      "rev": "858391acb472"
+    },
+    {
+      "folder": "posts/akbar-birbal-ek-katori-paani",
+      "slug": "akbar-birbal-ek-katori-paani",
+      "rev": "73697153a41c"
+    },
+    {
+      "folder": "posts/akbar-birbal-ek-take-mein-teen-cheez",
+      "slug": "akbar-birbal-ek-take-mein-teen-cheez",
+      "rev": "f94e1045a347"
+    },
+    {
+      "folder": "posts/akbar-birbal-ek-tara-zameen",
+      "slug": "akbar-birbal-ek-tara-zameen",
+      "rev": "29afe1179949"
+    },
+    {
+      "folder": "posts/akbar-birbal-gawah-peepal-ka-ped",
+      "slug": "akbar-birbal-gawah-peepal-ka-ped",
+      "rev": "5ad7c3ed48c6"
+    },
+    {
+      "folder": "posts/akbar-birbal-gussa-thanda-karne-ka-jaam",
+      "slug": "akbar-birbal-gussa-thanda-karne-ka-jaam",
+      "rev": "f9642f02a469"
+    },
+    {
+      "folder": "posts/akbar-birbal-haathi-ka-vajan",
+      "slug": "akbar-birbal-haathi-ka-vajan",
+      "rev": "6f4eae91ddfe"
+    },
+    {
+      "folder": "posts/akbar-birbal-jhootha-sant",
+      "slug": "akbar-birbal-jhootha-sant",
+      "rev": "5b8203c86757"
+    },
+    {
+      "folder": "posts/akbar-birbal-joota-chupai-shahi",
+      "slug": "akbar-birbal-joota-chupai-shahi",
+      "rev": "de67a0aabc97"
+    },
+    {
+      "folder": "posts/akbar-birbal-kaali-billi-shagun",
+      "slug": "akbar-birbal-kaali-billi-shagun",
+      "rev": "bd62a8c83c9a"
+    },
+    {
+      "folder": "posts/akbar-birbal-kache-ghade-ki-sewa",
+      "slug": "akbar-birbal-kache-ghade-ki-sewa",
+      "rev": "c3ff5222bc81"
+    },
+    {
+      "folder": "posts/akbar-birbal-kale-kagaz-ka-khat",
+      "slug": "akbar-birbal-kale-kagaz-ka-khat",
+      "rev": "cb2fcca48f59"
+    },
+    {
+      "folder": "posts/akbar-birbal-kaun-bada-kavi",
+      "slug": "akbar-birbal-kaun-bada-kavi",
+      "rev": "d12c6a2a628a"
+    },
+    {
+      "folder": "posts/akbar-birbal-khali-sandook-ki-chaal",
+      "slug": "akbar-birbal-khali-sandook-ki-chaal",
+      "rev": "85785d683642"
+    },
+    {
+      "folder": "posts/akbar-birbal-khamosh-haathi",
+      "slug": "akbar-birbal-khamosh-haathi",
+      "rev": "2c48c3ddde70"
+    },
+    {
+      "folder": "posts/akbar-birbal-khokhla-baat",
+      "slug": "akbar-birbal-khokhla-baat",
+      "rev": "8291ed77a332"
+    },
+    {
+      "folder": "posts/akbar-birbal-khushboo-ke-paise",
+      "slug": "akbar-birbal-khushboo-ke-paise",
+      "rev": "851a577868e4"
+    },
+    {
+      "folder": "posts/akbar-birbal-kisan-ka-ghoda",
+      "slug": "akbar-birbal-kisan-ka-ghoda",
+      "rev": "3b4e2d21373b"
+    },
+    {
+      "folder": "posts/akbar-birbal-kue-ka-paani",
+      "slug": "akbar-birbal-kue-ka-paani",
+      "rev": "39c516dd2ae0"
+    },
+    {
+      "folder": "posts/akbar-birbal-mitti-ka-bhoj",
+      "slug": "akbar-birbal-mitti-ka-bhoj",
+      "rev": "434cc32c353e"
+    },
+    {
+      "folder": "posts/akbar-birbal-neki-ka-khata",
+      "slug": "akbar-birbal-neki-ka-khata",
+      "rev": "e8d76e8f8a56"
+    },
+    {
+      "folder": "posts/akbar-birbal-paan-ka-beeda",
+      "slug": "akbar-birbal-paan-ka-beeda",
+      "rev": "a53415ee5257"
+    },
+    {
+      "folder": "posts/akbar-birbal-paanch-roti-ka-hisaab",
+      "slug": "akbar-birbal-paanch-roti-ka-hisaab",
+      "rev": "4fdd7276de83"
+    },
+    {
+      "folder": "posts/akbar-birbal-pankhon-ka-takiya",
+      "slug": "akbar-birbal-pankhon-ka-takiya",
+      "rev": "dd1251878bce"
+    },
+    {
+      "folder": "posts/akbar-birbal-raja-ki-neend",
+      "slug": "akbar-birbal-raja-ki-neend",
+      "rev": "f79a941ad3c5"
+    },
+    {
+      "folder": "posts/akbar-birbal-sabse-bada-moorkh",
+      "slug": "akbar-birbal-sabse-bada-moorkh",
+      "rev": "438b1c06e4f7"
+    },
+    {
+      "folder": "posts/akbar-birbal-sabse-mehangi-dawai",
+      "slug": "akbar-birbal-sabse-mehangi-dawai",
+      "rev": "585bb952d540"
+    },
+    {
+      "folder": "posts/akbar-birbal-sabse-tez-kya",
+      "slug": "akbar-birbal-sabse-tez-kya",
+      "rev": "745341c18379"
+    },
+    {
+      "folder": "posts/akbar-birbal-sacche-dost-ki-parakh",
+      "slug": "akbar-birbal-sacche-dost-ki-parakh",
+      "rev": "442241820aa7"
+    },
+    {
+      "folder": "posts/akbar-birbal-shahi-shatranj",
+      "slug": "akbar-birbal-shahi-shatranj",
+      "rev": "8492108b8b81"
+    },
+    {
+      "folder": "posts/akbar-birbal-sooraj-kidhar-nikalta",
+      "slug": "akbar-birbal-sooraj-kidhar-nikalta",
+      "rev": "d36c8a6f378b"
+    },
+    {
+      "folder": "posts/akbar-birbal-talab-ki-lehar",
+      "slug": "akbar-birbal-talab-ki-lehar",
+      "rev": "9225aa626395"
+    },
+    {
+      "folder": "posts/akbar-birbal-tedhi-lakdiyon-ka-mol",
+      "slug": "akbar-birbal-tedhi-lakdiyon-ka-mol",
+      "rev": "ebf679dc863c"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bengali-baul-ki-ektara",
+      "slug": "hindi-lokkatha-bengali-baul-ki-ektara",
+      "rev": "200e9d4f83b3"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bengali-kagaz-ki-nauka",
+      "slug": "hindi-lokkatha-bengali-kagaz-ki-nauka",
+      "rev": "32274fb8f882"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bengali-kirtan-aur-chor",
+      "slug": "hindi-lokkatha-bengali-kirtan-aur-chor",
+      "rev": "e10f68dbfc87"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bengali-narkel-gachh-ka-nyay",
+      "slug": "hindi-lokkatha-bengali-narkel-gachh-ka-nyay",
+      "rev": "ac76ee993046"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bengali-padma-nadi-ki-machhli",
+      "slug": "hindi-lokkatha-bengali-padma-nadi-ki-machhli",
+      "rev": "036bbeed3bab"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bihari-gajbhar-neend-aur-kheti",
+      "slug": "hindi-lokkatha-bihari-gajbhar-neend-aur-kheti",
+      "rev": "f77497a783e4"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bihari-ganga-ghat-ka-pandit",
+      "slug": "hindi-lokkatha-bihari-ganga-ghat-ka-pandit",
+      "rev": "439c5956592e"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bihari-mithila-ki-madhubani",
+      "slug": "hindi-lokkatha-bihari-mithila-ki-madhubani",
+      "rev": "b558be7ae207"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bihari-sattu-ki-potli",
+      "slug": "hindi-lokkatha-bihari-sattu-ki-potli",
+      "rev": "7c4a32f4dfaa"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bihari-talab-ka-kachhua-aur-kisan",
+      "slug": "hindi-lokkatha-bihari-talab-ka-kachhua-aur-kisan",
+      "rev": "c99967441dc4"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bundelkhandi-betwa-ka-mallah",
+      "slug": "hindi-lokkatha-bundelkhandi-betwa-ka-mallah",
+      "rev": "2439c068947a"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bundelkhandi-chhappan-pakwan",
+      "slug": "hindi-lokkatha-bundelkhandi-chhappan-pakwan",
+      "rev": "27dd34994088"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bundelkhandi-dharti-ka-bhoj",
+      "slug": "hindi-lokkatha-bundelkhandi-dharti-ka-bhoj",
+      "rev": "c6d1b918c42d"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bundelkhandi-kisan-aur-baba-ki-lathi",
+      "slug": "hindi-lokkatha-bundelkhandi-kisan-aur-baba-ki-lathi",
+      "rev": "7269d7bdbf22"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-bundelkhandi-mahoba-ka-lohar",
+      "slug": "hindi-lokkatha-bundelkhandi-mahoba-ka-lohar",
+      "rev": "5c3919720edf"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-garhwali-bhimtal-ki-daayri",
+      "slug": "hindi-lokkatha-garhwali-bhimtal-ki-daayri",
+      "rev": "1e261a8ab36d"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-garhwali-buransh-ki-kali",
+      "slug": "hindi-lokkatha-garhwali-buransh-ki-kali",
+      "rev": "f5fa7a0bb5d7"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-garhwali-dhol-damau-ki-gali",
+      "slug": "hindi-lokkatha-garhwali-dhol-damau-ki-gali",
+      "rev": "c1b2931823ef"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-garhwali-mandua-ki-roti",
+      "slug": "hindi-lokkatha-garhwali-mandua-ki-roti",
+      "rev": "f883e0eea0fc"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-garhwali-pahar-ka-sacha-bhoj",
+      "slug": "hindi-lokkatha-garhwali-pahar-ka-sacha-bhoj",
+      "rev": "98b6c8d2cd4f"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-himachali-chamba-ka-rumal",
+      "slug": "hindi-lokkatha-himachali-chamba-ka-rumal",
+      "rev": "2db05ee64cc5"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-himachali-devdar-ka-ghonsla",
+      "slug": "hindi-lokkatha-himachali-devdar-ka-ghonsla",
+      "rev": "9f57fd3a95fd"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-himachali-kullu-ka-bansuriwala",
+      "slug": "hindi-lokkatha-himachali-kullu-ka-bansuriwala",
+      "rev": "e2540db3a493"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-himachali-pahadi-chashma",
+      "slug": "hindi-lokkatha-himachali-pahadi-chashma",
+      "rev": "5d20b42f4769"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-himachali-seb-ka-bagicha",
+      "slug": "hindi-lokkatha-himachali-seb-ka-bagicha",
+      "rev": "debdc5b3b404"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-jataka-andhkar-mein-sahaara",
+      "slug": "hindi-lokkatha-jataka-andhkar-mein-sahaara",
+      "rev": "618e9251c54a"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-jataka-bada-kya-shakti-ya-kshama",
+      "slug": "hindi-lokkatha-jataka-bada-kya-shakti-ya-kshama",
+      "rev": "dcf8dbe8fc2c"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-jataka-bhikshu-aur-mukhauta",
+      "slug": "hindi-lokkatha-jataka-bhikshu-aur-mukhauta",
+      "rev": "f2012084a8d0"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-jataka-neem-ka-paudha-aur-raja",
+      "slug": "hindi-lokkatha-jataka-neem-ka-paudha-aur-raja",
+      "rev": "0aa098d02a48"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-jataka-samudri-kachhua-aur-dost",
+      "slug": "hindi-lokkatha-jataka-samudri-kachhua-aur-dost",
+      "rev": "b89aa9c5a37d"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-kashmiri-akbar-nahi-bunakar",
+      "slug": "hindi-lokkatha-kashmiri-akbar-nahi-bunakar",
+      "rev": "b1baa2aba24c"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-kashmiri-barf-mein-angithi",
+      "slug": "hindi-lokkatha-kashmiri-barf-mein-angithi",
+      "rev": "ae6ba9077b11"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-kashmiri-chinar-ki-chhaon",
+      "slug": "hindi-lokkatha-kashmiri-chinar-ki-chhaon",
+      "rev": "5c6b7c385388"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-kashmiri-dal-ka-shikara",
+      "slug": "hindi-lokkatha-kashmiri-dal-ka-shikara",
+      "rev": "265a2f8a7440"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-kashmiri-kesar-ki-kyari",
+      "slug": "hindi-lokkatha-kashmiri-kesar-ki-kyari",
+      "rev": "05f0d876a4e2"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-malwa-banyan-ka-chaupal",
+      "slug": "hindi-lokkatha-malwa-banyan-ka-chaupal",
+      "rev": "4469ae32737b"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-malwa-dhar-ka-darji",
+      "slug": "hindi-lokkatha-malwa-dhar-ka-darji",
+      "rev": "076ffd253918"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-malwa-gehoon-ke-beej-aur-khet",
+      "slug": "hindi-lokkatha-malwa-gehoon-ke-beej-aur-khet",
+      "rev": "1c8c3a977f57"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-malwa-indori-halwai-ka-hisab",
+      "slug": "hindi-lokkatha-malwa-indori-halwai-ka-hisab",
+      "rev": "fbc5c1c304a8"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-malwa-kshipra-ka-kumhar",
+      "slug": "hindi-lokkatha-malwa-kshipra-ka-kumhar",
+      "rev": "74cc82d2e0f0"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-rajasthani-bawdi-ka-paani",
+      "slug": "hindi-lokkatha-rajasthani-bawdi-ka-paani",
+      "rev": "66f19a2ac785"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-rajasthani-chatur-churanwala",
+      "slug": "hindi-lokkatha-rajasthani-chatur-churanwala",
+      "rev": "a1e54be18310"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-rajasthani-dhol-ki-awaaz",
+      "slug": "hindi-lokkatha-rajasthani-dhol-ki-awaaz",
+      "rev": "a4550e7dd296"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-rajasthani-pabu-kisan-ka-oot",
+      "slug": "hindi-lokkatha-rajasthani-pabu-kisan-ka-oot",
+      "rev": "71a30068354d"
+    },
+    {
+      "folder": "posts/hindi-lokkatha-rajasthani-sona-nahi-bajra",
+      "slug": "hindi-lokkatha-rajasthani-sona-nahi-bajra",
+      "rev": "82fbf146184d"
+    },
+    {
+      "folder": "posts/hindi-nibandh-aatmvishwas",
+      "slug": "hindi-nibandh-aatmvishwas",
+      "rev": "45feedd77cde"
+    },
+    {
+      "folder": "posts/hindi-nibandh-anekta-mein-ekta",
+      "slug": "hindi-nibandh-anekta-mein-ekta",
+      "rev": "d5b5001b37c0"
+    },
+    {
+      "folder": "posts/hindi-nibandh-antariksh-mein-bharat",
+      "slug": "hindi-nibandh-antariksh-mein-bharat",
+      "rev": "27bd95e6b203"
+    },
+    {
+      "folder": "posts/hindi-nibandh-anushasan-ka-mahatva",
+      "slug": "hindi-nibandh-anushasan-ka-mahatva",
+      "rev": "453d1e348bc6"
+    },
+    {
+      "folder": "posts/hindi-nibandh-artificial-intelligence",
+      "slug": "hindi-nibandh-artificial-intelligence",
+      "rev": "0147959706b6"
+    },
+    {
+      "folder": "posts/hindi-nibandh-atmanirbhar-bharat",
+      "slug": "hindi-nibandh-atmanirbhar-bharat",
+      "rev": "b8508d1ee295"
+    },
+    {
+      "folder": "posts/hindi-nibandh-baisakhi",
+      "slug": "hindi-nibandh-baisakhi",
+      "rev": "df35303f5a6d"
+    },
+    {
+      "folder": "posts/hindi-nibandh-bal-shram",
+      "slug": "hindi-nibandh-bal-shram",
+      "rev": "0cb01dd5dcf7"
+    },
+    {
+      "folder": "posts/hindi-nibandh-bharat-ke-gaav",
+      "slug": "hindi-nibandh-bharat-ke-gaav",
+      "rev": "cd17ffcb8071"
+    },
+    {
+      "folder": "posts/hindi-nibandh-bhrashtachar-ek-samasya",
+      "slug": "hindi-nibandh-bhrashtachar-ek-samasya",
+      "rev": "726492cf495c"
+    },
+    {
+      "folder": "posts/hindi-nibandh-chhatrapati-shivaji-maharaj",
+      "slug": "hindi-nibandh-chhatrapati-shivaji-maharaj",
+      "rev": "bace42b36da1"
+    },
+    {
+      "folder": "posts/hindi-nibandh-christmas",
+      "slug": "hindi-nibandh-christmas",
+      "rev": "c6f319a67aa7"
+    },
+    {
+      "folder": "posts/hindi-nibandh-computer-ka-mahatva",
+      "slug": "hindi-nibandh-computer-ka-mahatva",
+      "rev": "3fa5cb7ae63f"
+    },
+    {
+      "folder": "posts/hindi-nibandh-cyber-suraksha",
+      "slug": "hindi-nibandh-cyber-suraksha",
+      "rev": "1e9ae5fde07d"
+    },
+    {
+      "folder": "posts/hindi-nibandh-dahej-pratha",
+      "slug": "hindi-nibandh-dahej-pratha",
+      "rev": "fdab0c5c94dc"
+    },
+    {
+      "folder": "posts/hindi-nibandh-dr-bhimrao-ambedkar",
+      "slug": "hindi-nibandh-dr-bhimrao-ambedkar",
+      "rev": "ea8ea9c084ac"
+    },
+    {
+      "folder": "posts/hindi-nibandh-eid-ul-fitr",
+      "slug": "hindi-nibandh-eid-ul-fitr",
+      "rev": "6867941be578"
+    },
+    {
+      "folder": "posts/hindi-nibandh-guru-shishya-parampara",
+      "slug": "hindi-nibandh-guru-shishya-parampara",
+      "rev": "682e18f7067a"
+    },
+    {
+      "folder": "posts/hindi-nibandh-hindi-bhasha-ka-mahatva",
+      "slug": "hindi-nibandh-hindi-bhasha-ka-mahatva",
+      "rev": "2799f486cddd"
+    },
+    {
+      "folder": "posts/hindi-nibandh-internet-ka-mahatva",
+      "slug": "hindi-nibandh-internet-ka-mahatva",
+      "rev": "d84bc0209347"
+    },
+    {
+      "folder": "posts/hindi-nibandh-jansankhya-vriddhi",
+      "slug": "hindi-nibandh-jansankhya-vriddhi",
+      "rev": "2bbf1fc2bcd8"
+    },
+    {
+      "folder": "posts/hindi-nibandh-makar-sankranti",
+      "slug": "hindi-nibandh-makar-sankranti",
+      "rev": "0e1533932e1b"
+    },
+    {
+      "folder": "posts/hindi-nibandh-mehangai-ki-samasya",
+      "slug": "hindi-nibandh-mehangai-ki-samasya",
+      "rev": "1fb924b0792c"
+    },
+    {
+      "folder": "posts/hindi-nibandh-mera-priya-tyohar-dashahara",
+      "slug": "hindi-nibandh-mera-priya-tyohar-dashahara",
+      "rev": "e39e01802487"
+    },
+    {
+      "folder": "posts/hindi-nibandh-mitrata-ka-mahatva",
+      "slug": "hindi-nibandh-mitrata-ka-mahatva",
+      "rev": "b13a370c4c3a"
+    },
+    {
+      "folder": "posts/hindi-nibandh-paropkar",
+      "slug": "hindi-nibandh-paropkar",
+      "rev": "22bf1729b786"
+    },
+    {
+      "folder": "posts/hindi-nibandh-plastics-mukt-bharat",
+      "slug": "hindi-nibandh-plastics-mukt-bharat",
+      "rev": "bd4ce690255c"
+    },
+    {
+      "folder": "posts/hindi-nibandh-rani-lakshmibai",
+      "slug": "hindi-nibandh-rani-lakshmibai",
+      "rev": "455938d5ce2a"
+    },
+    {
+      "folder": "posts/hindi-nibandh-sarak-suraksha",
+      "slug": "hindi-nibandh-sarak-suraksha",
+      "rev": "d0d0a4c0faa7"
+    },
+    {
+      "folder": "posts/hindi-nibandh-sardar-vallabhbhai-patel",
+      "slug": "hindi-nibandh-sardar-vallabhbhai-patel",
+      "rev": "ddc856397e30"
+    },
+    {
+      "folder": "posts/hindi-nibandh-satsangati-ka-mahatva",
+      "slug": "hindi-nibandh-satsangati-ka-mahatva",
+      "rev": "582679d8cbc0"
+    },
+    {
+      "folder": "posts/hindi-nibandh-satya-aur-ahimsa",
+      "slug": "hindi-nibandh-satya-aur-ahimsa",
+      "rev": "e04ac0f77877"
+    },
+    {
+      "folder": "posts/hindi-nibandh-saur-urja-ka-mahatva",
+      "slug": "hindi-nibandh-saur-urja-ka-mahatva",
+      "rev": "581fccaea6dd"
+    },
+    {
+      "folder": "posts/hindi-nibandh-savitribai-phule",
+      "slug": "hindi-nibandh-savitribai-phule",
+      "rev": "8ae98012c8e5"
+    },
+    {
+      "folder": "posts/hindi-nibandh-shiksha-ka-mahatva",
+      "slug": "hindi-nibandh-shiksha-ka-mahatva",
+      "rev": "9b6bbddedc89"
+    },
+    {
+      "folder": "posts/hindi-nibandh-social-media-prabhav",
+      "slug": "hindi-nibandh-social-media-prabhav",
+      "rev": "67b14fff5ad1"
+    },
+    {
+      "folder": "posts/hindi-nibandh-subhas-chandra-bose",
+      "slug": "hindi-nibandh-subhas-chandra-bose",
+      "rev": "a7057bec6bae"
+    },
+    {
+      "folder": "posts/hindi-nibandh-swasthya-aur-yoga",
+      "slug": "hindi-nibandh-swasthya-aur-yoga",
+      "rev": "adb8d46ac734"
+    },
+    {
+      "folder": "posts/hindi-nibandh-vanya-jeev-sanrakshan",
+      "slug": "hindi-nibandh-vanya-jeev-sanrakshan",
+      "rev": "33447d8b27ea"
+    },
+    {
+      "folder": "posts/hindi-nibandh-vasant-panchami",
+      "slug": "hindi-nibandh-vasant-panchami",
+      "rev": "d0bae64316a6"
+    },
+    {
+      "folder": "posts/hindi-sahitya-ajneya",
+      "slug": "hindi-sahitya-ajneya",
+      "rev": "f7b0cc42dfe6"
+    },
+    {
+      "folder": "posts/hindi-sahitya-amir-khusrau",
+      "slug": "hindi-sahitya-amir-khusrau",
+      "rev": "403847e74025"
+    },
+    {
+      "folder": "posts/hindi-sahitya-ayodhya-singh-upadhyay-hariaudh",
+      "slug": "hindi-sahitya-ayodhya-singh-upadhyay-hariaudh",
+      "rev": "420af6796bef"
+    },
+    {
+      "folder": "posts/hindi-sahitya-bhaktikal-swarna-yug",
+      "slug": "hindi-sahitya-bhaktikal-swarna-yug",
+      "rev": "98414b0ce80c"
+    },
+    {
+      "folder": "posts/hindi-sahitya-bhawani-prasad-mishra",
+      "slug": "hindi-sahitya-bhawani-prasad-mishra",
+      "rev": "e2758bb4b7ee"
+    },
+    {
+      "folder": "posts/hindi-sahitya-bhisham-sahni",
+      "slug": "hindi-sahitya-bhisham-sahni",
+      "rev": "f172f156f248"
+    },
+    {
+      "folder": "posts/hindi-sahitya-bihari",
+      "slug": "hindi-sahitya-bihari",
+      "rev": "8dad2e7e41a8"
+    },
+    {
+      "folder": "posts/hindi-sahitya-chhayavad-yug",
+      "slug": "hindi-sahitya-chhayavad-yug",
+      "rev": "32f445e95d95"
+    },
+    {
+      "folder": "posts/hindi-sahitya-dharmavir-bharati",
+      "slug": "hindi-sahitya-dharmavir-bharati",
+      "rev": "6b588b5a72e3"
+    },
+    {
+      "folder": "posts/hindi-sahitya-gajanan-madhav-muktibodh",
+      "slug": "hindi-sahitya-gajanan-madhav-muktibodh",
+      "rev": "2a13c7b6c3b6"
+    },
+    {
+      "folder": "posts/hindi-sahitya-ghananand",
+      "slug": "hindi-sahitya-ghananand",
+      "rev": "444f72d7ba27"
+    },
+    {
+      "folder": "posts/hindi-sahitya-harishankar-parsai",
+      "slug": "hindi-sahitya-harishankar-parsai",
+      "rev": "6a85c091cf23"
+    },
+    {
+      "folder": "posts/hindi-sahitya-jainendra-kumar",
+      "slug": "hindi-sahitya-jainendra-kumar",
+      "rev": "ba142d388fba"
+    },
+    {
+      "folder": "posts/hindi-sahitya-kedarnath-agarwal",
+      "slug": "hindi-sahitya-kedarnath-agarwal",
+      "rev": "3232f59e6d12"
+    },
+    {
+      "folder": "posts/hindi-sahitya-keshavdas",
+      "slug": "hindi-sahitya-keshavdas",
+      "rev": "a20cc7b8a91a"
+    },
+    {
+      "folder": "posts/hindi-sahitya-krishna-sobti",
+      "slug": "hindi-sahitya-krishna-sobti",
+      "rev": "79b2dd03a6fe"
+    },
+    {
+      "folder": "posts/hindi-sahitya-mahakavi-bhushan",
+      "slug": "hindi-sahitya-mahakavi-bhushan",
+      "rev": "4a91dabf8e2f"
+    },
+    {
+      "folder": "posts/hindi-sahitya-mahavir-prasad-dwivedi",
+      "slug": "hindi-sahitya-mahavir-prasad-dwivedi",
+      "rev": "6f46e86d73c5"
+    },
+    {
+      "folder": "posts/hindi-sahitya-makhanlal-chaturvedi",
+      "slug": "hindi-sahitya-makhanlal-chaturvedi",
+      "rev": "d4878e224e04"
+    },
+    {
+      "folder": "posts/hindi-sahitya-malik-muhammad-jayasi",
+      "slug": "hindi-sahitya-malik-muhammad-jayasi",
+      "rev": "4302ab10edd0"
+    },
+    {
+      "folder": "posts/hindi-sahitya-mannu-bhandari",
+      "slug": "hindi-sahitya-mannu-bhandari",
+      "rev": "eceb6e94a75e"
+    },
+    {
+      "folder": "posts/hindi-sahitya-mirabai",
+      "slug": "hindi-sahitya-mirabai",
+      "rev": "f85a647ad3ef"
+    },
+    {
+      "folder": "posts/hindi-sahitya-mohan-rakesh",
+      "slug": "hindi-sahitya-mohan-rakesh",
+      "rev": "aa311bf64336"
+    },
+    {
+      "folder": "posts/hindi-sahitya-nagarjun",
+      "slug": "hindi-sahitya-nagarjun",
+      "rev": "7369a8aff0c9"
+    },
+    {
+      "folder": "posts/hindi-sahitya-rahim",
+      "slug": "hindi-sahitya-rahim",
+      "rev": "95585e01a114"
+    },
+    {
+      "folder": "posts/hindi-sahitya-rahul-sankrityayan",
+      "slug": "hindi-sahitya-rahul-sankrityayan",
+      "rev": "1865c6f21b55"
+    },
+    {
+      "folder": "posts/hindi-sahitya-ramchandra-shukla",
+      "slug": "hindi-sahitya-ramchandra-shukla",
+      "rev": "1da2dedb04e6"
+    },
+    {
+      "folder": "posts/hindi-sahitya-raskhan",
+      "slug": "hindi-sahitya-raskhan",
+      "rev": "1230a2902437"
+    },
+    {
+      "folder": "posts/hindi-sahitya-sant-raidas",
+      "slug": "hindi-sahitya-sant-raidas",
+      "rev": "f7f110cf3146"
+    },
+    {
+      "folder": "posts/hindi-sahitya-shivmangal-singh-suman",
+      "slug": "hindi-sahitya-shivmangal-singh-suman",
+      "rev": "256c323acdd3"
+    },
+    {
+      "folder": "posts/hindi-sahitya-shrilal-shukla",
+      "slug": "hindi-sahitya-shrilal-shukla",
+      "rev": "d6881fbc0eed"
+    },
+    {
+      "folder": "posts/hindi-sahitya-sohanlal-dwivedi",
+      "slug": "hindi-sahitya-sohanlal-dwivedi",
+      "rev": "e39e76652c2e"
+    },
+    {
+      "folder": "posts/hindi-sahitya-subhadra-kumari-chauhan",
+      "slug": "hindi-sahitya-subhadra-kumari-chauhan",
+      "rev": "1578ea1af9a1"
+    },
+    {
+      "folder": "posts/hindi-sahitya-vidyapati",
+      "slug": "hindi-sahitya-vidyapati",
+      "rev": "9656f354021b"
+    },
+    {
+      "folder": "posts/hindi-sahitya-yashpal",
+      "slug": "hindi-sahitya-yashpal",
+      "rev": "8151e6be588e"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-aavedan-patra-pradhanacharya-namuna",
+      "slug": "hindi-vyakaran-aavedan-patra-pradhanacharya-namuna",
+      "rev": "8ade4479baaf"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-anupras-yamak-shlesh-alankar",
+      "slug": "hindi-vyakaran-anupras-yamak-shlesh-alankar",
+      "rev": "17b7b9c247be"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-anuswar-aur-anunasik-mein-antar",
+      "slug": "hindi-vyakaran-anuswar-aur-anunasik-mein-antar",
+      "rev": "cbc8d515f8d4"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-arth-ke-aadhar-par-vakya-bhed",
+      "slug": "hindi-vyakaran-arth-ke-aadhar-par-vakya-bhed",
+      "rev": "a00319f8a21b"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-ayadi-sandhi-niyam-udaharan",
+      "slug": "hindi-vyakaran-ayadi-sandhi-niyam-udaharan",
+      "rev": "e624434df6f9"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-bahuvrihi-avyayibhav-samaas",
+      "slug": "hindi-vyakaran-bahuvrihi-avyayibhav-samaas",
+      "rev": "33840633f8b2"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-deshaj-videshaj-shabd-suchi",
+      "slug": "hindi-vyakaran-deshaj-videshaj-shabd-suchi",
+      "rev": "3f25bc23cd91"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-dirgha-sandhi-niyam-udaharan",
+      "slug": "hindi-vyakaran-dirgha-sandhi-niyam-udaharan",
+      "rev": "00c507bf2e2d"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-dvandva-samaas-prakar-udaharan",
+      "slug": "hindi-vyakaran-dvandva-samaas-prakar-udaharan",
+      "rev": "80cffa798b78"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-ekarthak-prateet-shabd",
+      "slug": "hindi-vyakaran-ekarthak-prateet-shabd",
+      "rev": "ad4b23241f2a"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-email-aur-laghukatha-lekhan",
+      "slug": "hindi-vyakaran-email-aur-laghukatha-lekhan",
+      "rev": "e4328585a0a0"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-gun-sandhi-niyam-udaharan",
+      "slug": "hindi-vyakaran-gun-sandhi-niyam-udaharan",
+      "rev": "13bbee4998dd"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-karmadharay-dvigu-samaas-antar",
+      "slug": "hindi-vyakaran-karmadharay-dvigu-samaas-antar",
+      "rev": "6f7babccf813"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-lokoktiyan-vyavaharik-jeevan",
+      "slug": "hindi-vyakaran-lokoktiyan-vyavaharik-jeevan",
+      "rev": "56cdf12e0fde"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-muhavare-aur-lokokti-mein-antar",
+      "slug": "hindi-vyakaran-muhavare-aur-lokokti-mein-antar",
+      "rev": "f50ba332e036"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-muhavare-body-parts-arth-prayog",
+      "slug": "hindi-vyakaran-muhavare-body-parts-arth-prayog",
+      "rev": "d8bd9476b08f"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-muhavare-krodh-aur-sahas",
+      "slug": "hindi-vyakaran-muhavare-krodh-aur-sahas",
+      "rev": "02a166760351"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-nukta-aur-halant-ke-niyam",
+      "slug": "hindi-vyakaran-nukta-aur-halant-ke-niyam",
+      "rev": "89df3dc2e9b5"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-pratyay-krit-aur-taddhit",
+      "slug": "hindi-vyakaran-pratyay-krit-aur-taddhit",
+      "rev": "ac45fab2584d"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-ra-ke-vibhinn-roop-reph-paden",
+      "slug": "hindi-vyakaran-ra-ke-vibhinn-roop-reph-paden",
+      "rev": "fe1ad4258e2d"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-rachna-ke-aadhar-par-shabd",
+      "slug": "hindi-vyakaran-rachna-ke-aadhar-par-shabd",
+      "rev": "b4897e7c6d28"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-saar-lekhan-aur-apathit-gadyansh",
+      "slug": "hindi-vyakaran-saar-lekhan-aur-apathit-gadyansh",
+      "rev": "49ea90c50634"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-sambandhbodhak-vismayadibodhak-avyay",
+      "slug": "hindi-vyakaran-sambandhbodhak-vismayadibodhak-avyay",
+      "rev": "a81f9a92c43e"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-samuchchaybodhak-avyay-aur-bhed",
+      "slug": "hindi-vyakaran-samuchchaybodhak-avyay-aur-bhed",
+      "rev": "be8ceb779b0e"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-samvad-lekhan-do-mitron-ke-beech",
+      "slug": "hindi-vyakaran-samvad-lekhan-do-mitron-ke-beech",
+      "rev": "a46b3b5cdf37"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-sankar-shabd-aur-udaharan",
+      "slug": "hindi-vyakaran-sankar-shabd-aur-udaharan",
+      "rev": "8d6bb3036401"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-shabd-ke-bhed-utpatti-ke-aadhar",
+      "slug": "hindi-vyakaran-shabd-ke-bhed-utpatti-ke-aadhar",
+      "rev": "f1c42d09040f"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-shikayati-patra-lekhan-namuna",
+      "slug": "hindi-vyakaran-shikayati-patra-lekhan-namuna",
+      "rev": "c7aaa52c11fb"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-tatpurush-samaas-ke-bhed",
+      "slug": "hindi-vyakaran-tatpurush-samaas-ke-bhed",
+      "rev": "c9d6109f6274"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-upma-roopak-utpreksha-alankar",
+      "slug": "hindi-vyakaran-upma-roopak-utpreksha-alankar",
+      "rev": "3c73b4ec6440"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-upsarg-sanskrit-hindi-urdu",
+      "slug": "hindi-vyakaran-upsarg-sanskrit-hindi-urdu",
+      "rev": "bc9930af18e9"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-vakya-shuddhi-ke-pramukh-niyam",
+      "slug": "hindi-vyakaran-vakya-shuddhi-ke-pramukh-niyam",
+      "rev": "496b49360d02"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-vriddhi-sandhi-niyam-udaharan",
+      "slug": "hindi-vyakaran-vriddhi-sandhi-niyam-udaharan",
+      "rev": "0669331dd77e"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-yan-sandhi-niyam-udaharan",
+      "slug": "hindi-vyakaran-yan-sandhi-niyam-udaharan",
+      "rev": "9342bf888b80"
+    },
+    {
+      "folder": "posts/hindi-vyakaran-yugm-shabd-aur-arth-prayog",
+      "slug": "hindi-vyakaran-yugm-shabd-aur-arth-prayog",
+      "rev": "4635fc307983"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-aajoba-ani-lakdi-katora",
+      "slug": "marathi-bodhkatha-aajoba-ani-lakdi-katora",
+      "rev": "75b6fa7c4327"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-aandhla-ani-pangla-ekta",
+      "slug": "marathi-bodhkatha-aandhla-ani-pangla-ekta",
+      "rev": "3bd8fd570928"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-bagicha-ani-pakshi",
+      "slug": "marathi-bodhkatha-bagicha-ani-pakshi",
+      "rev": "accc17a67a7e"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-balu-ani-kadyachi-pishvi",
+      "slug": "marathi-bodhkatha-balu-ani-kadyachi-pishvi",
+      "rev": "dc79c2da1204"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-bhagya-ani-udyam",
+      "slug": "marathi-bodhkatha-bhagya-ani-udyam",
+      "rev": "1cd756b6ed9c"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-bhavishyavani-ani-bhram",
+      "slug": "marathi-bodhkatha-bhavishyavani-ani-bhram",
+      "rev": "454e86cd944d"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-bhediya-ani-koku",
+      "slug": "marathi-bodhkatha-bhediya-ani-koku",
+      "rev": "74cf4db939e6"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chatur-billi-ani-undranchi-sabha",
+      "slug": "marathi-bodhkatha-chatur-billi-ani-undranchi-sabha",
+      "rev": "637dc7ea079f"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chatur-ghodachor-ani-vyapari",
+      "slug": "marathi-bodhkatha-chatur-ghodachor-ani-vyapari",
+      "rev": "f633da2020ee"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chatur-kavla-ani-kolha",
+      "slug": "marathi-bodhkatha-chatur-kavla-ani-kolha",
+      "rev": "26629189cf00"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chatur-kokila-ani-kavla",
+      "slug": "marathi-bodhkatha-chatur-kokila-ani-kavla",
+      "rev": "a7bef874522d"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chatur-mulgi-ani-kadhaycha-tel",
+      "slug": "marathi-bodhkatha-chatur-mulgi-ani-kadhaycha-tel",
+      "rev": "49a7e0feb8fa"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chatur-sheli-ani-landga",
+      "slug": "marathi-bodhkatha-chatur-sheli-ani-landga",
+      "rev": "1b4768ca4a92"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chhoti-khari-ani-setu",
+      "slug": "marathi-bodhkatha-chhoti-khari-ani-setu",
+      "rev": "5a6c205151cc"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chhoti-masi-ani-chitra",
+      "slug": "marathi-bodhkatha-chhoti-masi-ani-chitra",
+      "rev": "53f52465f3aa"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chhoti-mungi-ani-hathi",
+      "slug": "marathi-bodhkatha-chhoti-mungi-ani-hathi",
+      "rev": "d3c4afe114ea"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-chimni-ani-samudra",
+      "slug": "marathi-bodhkatha-chimni-ani-samudra",
+      "rev": "31c38c473d58"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-dhan-ani-sampatti-dhol",
+      "slug": "marathi-bodhkatha-dhan-ani-sampatti-dhol",
+      "rev": "e05a536bcc1e"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-dhanadya-ani-gaani-ganara-moche",
+      "slug": "marathi-bodhkatha-dhanadya-ani-gaani-ganara-moche",
+      "rev": "c7a2d73506d0"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-dhobi-ani-kutra",
+      "slug": "marathi-bodhkatha-dhobi-ani-kutra",
+      "rev": "b18134b5329b"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-dolyatla-khada-ani-raja",
+      "slug": "marathi-bodhkatha-dolyatla-khada-ani-raja",
+      "rev": "ac68adad1e34"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-don-ghode-ani-vajan",
+      "slug": "marathi-bodhkatha-don-ghode-ani-vajan",
+      "rev": "8dc88ef25491"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-don-manse-ani-sone-potli",
+      "slug": "marathi-bodhkatha-don-manse-ani-sone-potli",
+      "rev": "d00d4a9b5978"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-don-mendhke-ani-vihir",
+      "slug": "marathi-bodhkatha-don-mendhke-ani-vihir",
+      "rev": "5d0c8610a665"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-don-mitra-ani-aswal",
+      "slug": "marathi-bodhkatha-don-mitra-ani-aswal",
+      "rev": "1f89c96069cd"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-don-mitra-ani-jaducha-arsa",
+      "slug": "marathi-bodhkatha-don-mitra-ani-jaducha-arsa",
+      "rev": "54ee6fbd05bc"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-ek-chahucha-pyala-raja",
+      "slug": "marathi-bodhkatha-ek-chahucha-pyala-raja",
+      "rev": "25070393ccfa"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-ek-chamaknara-himkhada",
+      "slug": "marathi-bodhkatha-ek-chamaknara-himkhada",
+      "rev": "6ba8e3c3da70"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-ek-jhade-don-pakshi",
+      "slug": "marathi-bodhkatha-ek-jhade-don-pakshi",
+      "rev": "cd4c14498c05"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-ek-muthi-sarson",
+      "slug": "marathi-bodhkatha-ek-muthi-sarson",
+      "rev": "676452b0f1c2"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-gadhav-ani-mithachi-goni",
+      "slug": "marathi-bodhkatha-gadhav-ani-mithachi-goni",
+      "rev": "5acce9116e66"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-kavad-ani-kalya-sapa",
+      "slug": "marathi-bodhkatha-kavad-ani-kalya-sapa",
+      "rev": "4d26186fdea7"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-khadak-ani-panyacha-them",
+      "slug": "marathi-bodhkatha-khadak-ani-panyacha-them",
+      "rev": "8ef93f6c991c"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-khedut-ani-gupt-dhan",
+      "slug": "marathi-bodhkatha-khedut-ani-gupt-dhan",
+      "rev": "54ebadd52a96"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-khelne-ani-aai",
+      "slug": "marathi-bodhkatha-khelne-ani-aai",
+      "rev": "7a80724bcb5f"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-kumbhar-ani-futka-ghada",
+      "slug": "marathi-bodhkatha-kumbhar-ani-futka-ghada",
+      "rev": "551af2ff2d29"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-lobhi-vyapari-ani-makad",
+      "slug": "marathi-bodhkatha-lobhi-vyapari-ani-makad",
+      "rev": "945240502919"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-mhatara-ghoda-ani-kolha",
+      "slug": "marathi-bodhkatha-mhatara-ghoda-ani-kolha",
+      "rev": "6a0f717919e2"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-mhatara-kisan-ani-ambiche-zad",
+      "slug": "marathi-bodhkatha-mhatara-kisan-ani-ambiche-zad",
+      "rev": "63dfbef72b53"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-mor-ani-bagla",
+      "slug": "marathi-bodhkatha-mor-ani-bagla",
+      "rev": "a45a969bef83"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-pandit-ani-navadi",
+      "slug": "marathi-bodhkatha-pandit-ani-navadi",
+      "rev": "38bdbc6f9551"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-panpoyi-ani-ek-bavli",
+      "slug": "marathi-bodhkatha-panpoyi-ani-ek-bavli",
+      "rev": "b66eea23fab1"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-raja-ani-don-pashu",
+      "slug": "marathi-bodhkatha-raja-ani-don-pashu",
+      "rev": "5256c83c2ba6"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-raja-ani-jaduche-bi",
+      "slug": "marathi-bodhkatha-raja-ani-jaduche-bi",
+      "rev": "80c01b339e72"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-raja-ani-muka-popat",
+      "slug": "marathi-bodhkatha-raja-ani-muka-popat",
+      "rev": "10bddf58a72c"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-raja-ani-tin-bhavuk-prashna",
+      "slug": "marathi-bodhkatha-raja-ani-tin-bhavuk-prashna",
+      "rev": "86cc1f0b7fd6"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-rajachi-angthi-ani-sabd",
+      "slug": "marathi-bodhkatha-rajachi-angthi-ani-sabd",
+      "rev": "4b36e1fe86d2"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-ranga-rangari-ani-bhed",
+      "slug": "marathi-bodhkatha-ranga-rangari-ani-bhed",
+      "rev": "ba06aee7e2b2"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-sadhu-ani-bichhu",
+      "slug": "marathi-bodhkatha-sadhu-ani-bichhu",
+      "rev": "92bd757835b7"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-sagar-ani-nadi",
+      "slug": "marathi-bodhkatha-sagar-ani-nadi",
+      "rev": "14f6468db077"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-sasa-ani-vanar-mitra",
+      "slug": "marathi-bodhkatha-sasa-ani-vanar-mitra",
+      "rev": "3d2722b0c2c9"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-shekh-ani-tuti-khurchi",
+      "slug": "marathi-bodhkatha-shekh-ani-tuti-khurchi",
+      "rev": "8f10e49eb50b"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-shetkari-ani-sarpatnara-saap",
+      "slug": "marathi-bodhkatha-shetkari-ani-sarpatnara-saap",
+      "rev": "b3f5245302c0"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-vagh-ani-ghanti",
+      "slug": "marathi-bodhkatha-vagh-ani-ghanti",
+      "rev": "a2e9ea45469c"
+    },
+    {
+      "folder": "posts/marathi-bodhkatha-velu-ani-vadal",
+      "slug": "marathi-bodhkatha-velu-ani-vadal",
+      "rev": "1288099325c6"
+    },
+    {
+      "folder": "posts/marathi-nibandh-annachi-nasadi-va-niyojan",
+      "slug": "marathi-nibandh-annachi-nasadi-va-niyojan",
+      "rev": "9dc3da7f1282"
+    },
+    {
+      "folder": "posts/marathi-nibandh-atmavishwas-yashachi-killi",
+      "slug": "marathi-nibandh-atmavishwas-yashachi-killi",
+      "rev": "03fc1853ab6b"
+    },
+    {
+      "folder": "posts/marathi-nibandh-berozgari-samasya-va-upay",
+      "slug": "marathi-nibandh-berozgari-samasya-va-upay",
+      "rev": "36ef986b1557"
+    },
+    {
+      "folder": "posts/marathi-nibandh-bhagat-singh-krantikari-jeevan",
+      "slug": "marathi-nibandh-bhagat-singh-krantikari-jeevan",
+      "rev": "5342780d4ef2"
+    },
+    {
+      "folder": "posts/marathi-nibandh-bhrashtachar-ek-samajik-shatru",
+      "slug": "marathi-nibandh-bhrashtachar-ek-samajik-shatru",
+      "rev": "4a949de75711"
+    },
+    {
+      "folder": "posts/marathi-nibandh-cyber-suraksha-va-digital-jagruti",
+      "slug": "marathi-nibandh-cyber-suraksha-va-digital-jagruti",
+      "rev": "c33031338709"
+    },
+    {
+      "folder": "posts/marathi-nibandh-dhwani-pradushan-va-arogya",
+      "slug": "marathi-nibandh-dhwani-pradushan-va-arogya",
+      "rev": "9e9c0dca3271"
+    },
+    {
+      "folder": "posts/marathi-nibandh-dr-homi-bhabha-vidnyan-yogdan",
+      "slug": "marathi-nibandh-dr-homi-bhabha-vidnyan-yogdan",
+      "rev": "b1b2217f9365"
+    },
+    {
+      "folder": "posts/marathi-nibandh-gad-kille-sanvardhan-maharashtra",
+      "slug": "marathi-nibandh-gad-kille-sanvardhan-maharashtra",
+      "rev": "a17111629870"
+    },
+    {
+      "folder": "posts/marathi-nibandh-gramin-vikas-ani-bharatatil-bavishya",
+      "slug": "marathi-nibandh-gramin-vikas-ani-bharatatil-bavishya",
+      "rev": "d65e671e8e57"
+    },
+    {
+      "folder": "posts/marathi-nibandh-harit-urja-va-saur-urja",
+      "slug": "marathi-nibandh-harit-urja-va-saur-urja",
+      "rev": "921ea3855043"
+    },
+    {
+      "folder": "posts/marathi-nibandh-hivale-ritu-shishir-varnan",
+      "slug": "marathi-nibandh-hivale-ritu-shishir-varnan",
+      "rev": "1a2bd939f7c9"
+    },
+    {
+      "folder": "posts/marathi-nibandh-jalsanvardhan-va-jalvyavasthapan",
+      "slug": "marathi-nibandh-jalsanvardhan-va-jalvyavasthapan",
+      "rev": "1781b08dadc7"
+    },
+    {
+      "folder": "posts/marathi-nibandh-kachra-vyavasthapan-va-punarvapr",
+      "slug": "marathi-nibandh-kachra-vyavasthapan-va-punarvapr",
+      "rev": "2f95e27402b7"
+    },
+    {
+      "folder": "posts/marathi-nibandh-krishikshetratil-nave-tantradnyan",
+      "slug": "marathi-nibandh-krishikshetratil-nave-tantradnyan",
+      "rev": "9fd1e347367c"
+    },
+    {
+      "folder": "posts/marathi-nibandh-krtrim-buddhimatta-ai-vardan-ki-avhan",
+      "slug": "marathi-nibandh-krtrim-buddhimatta-ai-vardan-ki-avhan",
+      "rev": "49a86a68b12e"
+    },
+    {
+      "folder": "posts/marathi-nibandh-loksankhya-vadh-samasya-va-niyojan",
+      "slug": "marathi-nibandh-loksankhya-vadh-samasya-va-niyojan",
+      "rev": "7a32be1baae6"
+    },
+    {
+      "folder": "posts/marathi-nibandh-lokshahi-ani-matdanacha-adhikar",
+      "slug": "marathi-nibandh-lokshahi-ani-matdanacha-adhikar",
+      "rev": "c0d73f88ed08"
+    },
+    {
+      "folder": "posts/marathi-nibandh-mahagai-samasya-va-samanya-manus",
+      "slug": "marathi-nibandh-mahagai-samasya-va-samanya-manus",
+      "rev": "d02a16a686ff"
+    },
+    {
+      "folder": "posts/marathi-nibandh-maharshi-karve-stree-shikshan",
+      "slug": "marathi-nibandh-maharshi-karve-stree-shikshan",
+      "rev": "6d4b7087b8be"
+    },
+    {
+      "folder": "posts/marathi-nibandh-mahila-sashaktikaran",
+      "slug": "marathi-nibandh-mahila-sashaktikaran",
+      "rev": "7e21fed66758"
+    },
+    {
+      "folder": "posts/marathi-nibandh-manasik-arogya-va-tanav-vyavasthapan",
+      "slug": "marathi-nibandh-manasik-arogya-va-tanav-vyavasthapan",
+      "rev": "22f42f785949"
+    },
+    {
+      "folder": "posts/marathi-nibandh-me-ek-phul-boltey",
+      "slug": "marathi-nibandh-me-ek-phul-boltey",
+      "rev": "82052d644602"
+    },
+    {
+      "folder": "posts/marathi-nibandh-me-pariksha-boltey",
+      "slug": "marathi-nibandh-me-pariksha-boltey",
+      "rev": "9ba14f26f6f2"
+    },
+    {
+      "folder": "posts/marathi-nibandh-me-pradhanmantri-zalo-tar",
+      "slug": "marathi-nibandh-me-pradhanmantri-zalo-tar",
+      "rev": "a8c1e1bcda09"
+    },
+    {
+      "folder": "posts/marathi-nibandh-me-rasta-boltoy",
+      "slug": "marathi-nibandh-me-rasta-boltoy",
+      "rev": "89035090e273"
+    },
+    {
+      "folder": "posts/marathi-nibandh-mitratvache-mahatva",
+      "slug": "marathi-nibandh-mitratvache-mahatva",
+      "rev": "b19ac2b5e1c4"
+    },
+    {
+      "folder": "posts/marathi-nibandh-nagarikanchi-kartavye-va-jabadari",
+      "slug": "marathi-nibandh-nagarikanchi-kartavye-va-jabadari",
+      "rev": "4e784af55cf1"
+    },
+    {
+      "folder": "posts/marathi-nibandh-new-education-policy-rashtriya-shikshan-dhoran",
+      "slug": "marathi-nibandh-new-education-policy-rashtriya-shikshan-dhoran",
+      "rev": "bc0247390acb"
+    },
+    {
+      "folder": "posts/marathi-nibandh-pandita-ramabai-stree-uddhar",
+      "slug": "marathi-nibandh-pandita-ramabai-stree-uddhar",
+      "rev": "85917e2a6bc0"
+    },
+    {
+      "folder": "posts/marathi-nibandh-paryatan-va-bhramanti-fayde",
+      "slug": "marathi-nibandh-paryatan-va-bhramanti-fayde",
+      "rev": "8c81d9753568"
+    },
+    {
+      "folder": "posts/marathi-nibandh-prajataksatta-din-26-january",
+      "slug": "marathi-nibandh-prajataksatta-din-26-january",
+      "rev": "81601d8e89b8"
+    },
+    {
+      "folder": "posts/marathi-nibandh-rashtrasant-tukdoji-maharaj",
+      "slug": "marathi-nibandh-rashtrasant-tukdoji-maharaj",
+      "rev": "cb9396345a64"
+    },
+    {
+      "folder": "posts/marathi-nibandh-rashtriya-ekatmata-anekatet-ekta",
+      "slug": "marathi-nibandh-rashtriya-ekatmata-anekatet-ekta",
+      "rev": "219b234dec88"
+    },
+    {
+      "folder": "posts/marathi-nibandh-sahakar-andolan-maharashtratil-yogdan",
+      "slug": "marathi-nibandh-sahakar-andolan-maharashtratil-yogdan",
+      "rev": "df6f0e3228bc"
+    },
+    {
+      "folder": "posts/marathi-nibandh-shahu-maharaj-samajik-samata",
+      "slug": "marathi-nibandh-shahu-maharaj-samajik-samata",
+      "rev": "fb0388ec1a36"
+    },
+    {
+      "folder": "posts/marathi-nibandh-shistache-mahatva-vidyarthi-jeevan",
+      "slug": "marathi-nibandh-shistache-mahatva-vidyarthi-jeevan",
+      "rev": "69c9d7a42e3b"
+    },
+    {
+      "folder": "posts/marathi-nibandh-shramdan-va-seveche-mahatva",
+      "slug": "marathi-nibandh-shramdan-va-seveche-mahatva",
+      "rev": "2cf70e1affa9"
+    },
+    {
+      "folder": "posts/marathi-nibandh-vayu-pradushan-karane-va-upay",
+      "slug": "marathi-nibandh-vayu-pradushan-karane-va-upay",
+      "rev": "e89e595a2832"
+    },
+    {
+      "folder": "posts/marathi-nibandh-vyasanmukti-va-tarun-pidhi",
+      "slug": "marathi-nibandh-vyasanmukti-va-tarun-pidhi",
+      "rev": "f6b1eabe525d"
+    },
+    {
+      "folder": "posts/marathi-sahitya-annabhau-sathe",
+      "slug": "marathi-sahitya-annabhau-sathe",
+      "rev": "6bb4ae289d95"
+    },
+    {
+      "folder": "posts/marathi-sahitya-ba-si-mardhekar",
+      "slug": "marathi-sahitya-ba-si-mardhekar",
+      "rev": "088b6ffc6474"
+    },
+    {
+      "folder": "posts/marathi-sahitya-bhalchandra-nemade",
+      "slug": "marathi-sahitya-bhalchandra-nemade",
+      "rev": "e7c9b7c0e099"
+    },
+    {
+      "folder": "posts/marathi-sahitya-chi-vi-joshi",
+      "slug": "marathi-sahitya-chi-vi-joshi",
+      "rev": "ec65801c6810"
+    },
+    {
+      "folder": "posts/marathi-sahitya-d-m-mirasdar",
+      "slug": "marathi-sahitya-d-m-mirasdar",
+      "rev": "62406be2c980"
+    },
+    {
+      "folder": "posts/marathi-sahitya-dalit-sahitya-chalwal",
+      "slug": "marathi-sahitya-dalit-sahitya-chalwal",
+      "rev": "2c2dbc3b6ec1"
+    },
+    {
+      "folder": "posts/marathi-sahitya-dasbodh",
+      "slug": "marathi-sahitya-dasbodh",
+      "rev": "26f6d049794f"
+    },
+    {
+      "folder": "posts/marathi-sahitya-daya-pawar",
+      "slug": "marathi-sahitya-daya-pawar",
+      "rev": "d6591f8006d9"
+    },
+    {
+      "folder": "posts/marathi-sahitya-dnyaneshwari",
+      "slug": "marathi-sahitya-dnyaneshwari",
+      "rev": "139edfa7e41d"
+    },
+    {
+      "folder": "posts/marathi-sahitya-g-a-kulkarni",
+      "slug": "marathi-sahitya-g-a-kulkarni",
+      "rev": "1fcb735a3c51"
+    },
+    {
+      "folder": "posts/marathi-sahitya-ga-di-madgulkar",
+      "slug": "marathi-sahitya-ga-di-madgulkar",
+      "rev": "fc8a8da01e7c"
+    },
+    {
+      "folder": "posts/marathi-sahitya-go-ni-dandekar",
+      "slug": "marathi-sahitya-go-ni-dandekar",
+      "rev": "421237b94657"
+    },
+    {
+      "folder": "posts/marathi-sahitya-grace",
+      "slug": "marathi-sahitya-grace",
+      "rev": "34e1586faa91"
+    },
+    {
+      "folder": "posts/marathi-sahitya-hari-narayan-apte",
+      "slug": "marathi-sahitya-hari-narayan-apte",
+      "rev": "a53477a5c2e9"
+    },
+    {
+      "folder": "posts/marathi-sahitya-indira-sant",
+      "slug": "marathi-sahitya-indira-sant",
+      "rev": "c7df9b7ce85d"
+    },
+    {
+      "folder": "posts/marathi-sahitya-iravati-karve",
+      "slug": "marathi-sahitya-iravati-karve",
+      "rev": "3b44917148ad"
+    },
+    {
+      "folder": "posts/marathi-sahitya-jaywant-dalvi",
+      "slug": "marathi-sahitya-jaywant-dalvi",
+      "rev": "4d8418c434d1"
+    },
+    {
+      "folder": "posts/marathi-sahitya-laxman-mane",
+      "slug": "marathi-sahitya-laxman-mane",
+      "rev": "c1031d05431c"
+    },
+    {
+      "folder": "posts/marathi-sahitya-mahesh-elkunchwar",
+      "slug": "marathi-sahitya-mahesh-elkunchwar",
+      "rev": "69f9cf7a8dcb"
+    },
+    {
+      "folder": "posts/marathi-sahitya-mangesh-padgaonkar",
+      "slug": "marathi-sahitya-mangesh-padgaonkar",
+      "rev": "8508861d3927"
+    },
+    {
+      "folder": "posts/marathi-sahitya-namdeo-dhasal",
+      "slug": "marathi-sahitya-namdeo-dhasal",
+      "rev": "755000e23295"
+    },
+    {
+      "folder": "posts/marathi-sahitya-narayan-surve",
+      "slug": "marathi-sahitya-narayan-surve",
+      "rev": "4febc18608e7"
+    },
+    {
+      "folder": "posts/marathi-sahitya-pra-ke-atre",
+      "slug": "marathi-sahitya-pra-ke-atre",
+      "rev": "cb5c357ca6be"
+    },
+    {
+      "folder": "posts/marathi-sahitya-s-n-pendse",
+      "slug": "marathi-sahitya-s-n-pendse",
+      "rev": "6781beb310b9"
+    },
+    {
+      "folder": "posts/marathi-sahitya-sant-chokhamela",
+      "slug": "marathi-sahitya-sant-chokhamela",
+      "rev": "eaeaf9f7633b"
+    },
+    {
+      "folder": "posts/marathi-sahitya-sant-eknath",
+      "slug": "marathi-sahitya-sant-eknath",
+      "rev": "5b9ad7e491af"
+    },
+    {
+      "folder": "posts/marathi-sahitya-sant-janabai",
+      "slug": "marathi-sahitya-sant-janabai",
+      "rev": "7fab47d89c99"
+    },
+    {
+      "folder": "posts/marathi-sahitya-sant-namdev",
+      "slug": "marathi-sahitya-sant-namdev",
+      "rev": "daf2d2c8f4f0"
+    },
+    {
+      "folder": "posts/marathi-sahitya-shankar-patil",
+      "slug": "marathi-sahitya-shankar-patil",
+      "rev": "1dce79905a26"
+    },
+    {
+      "folder": "posts/marathi-sahitya-shanta-shelke",
+      "slug": "marathi-sahitya-shanta-shelke",
+      "rev": "d324b33d023e"
+    },
+    {
+      "folder": "posts/marathi-sahitya-suresh-bhat",
+      "slug": "marathi-sahitya-suresh-bhat",
+      "rev": "49988a127527"
+    },
+    {
+      "folder": "posts/marathi-sahitya-vaishnav-varkari-parampara",
+      "slug": "marathi-sahitya-vaishnav-varkari-parampara",
+      "rev": "b3a700409691"
+    },
+    {
+      "folder": "posts/marathi-sahitya-vijay-tendulkar",
+      "slug": "marathi-sahitya-vijay-tendulkar",
+      "rev": "f4f2db78792b"
+    },
+    {
+      "folder": "posts/marathi-sahitya-vinda-karandikar",
+      "slug": "marathi-sahitya-vinda-karandikar",
+      "rev": "61dc630a7b2b"
+    },
+    {
+      "folder": "posts/marathi-sahitya-vyankatesh-madgulkar",
+      "slug": "marathi-sahitya-vyankatesh-madgulkar",
+      "rev": "25eb81649abe"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-anaupcharik-patra-abhinandan-nimantran",
+      "slug": "marathi-vyakaran-anaupcharik-patra-abhinandan-nimantran",
+      "rev": "d67f2b6ad1a6"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-anekarthi-samochcharit-shabd",
+      "slug": "marathi-vyakaran-anekarthi-samochcharit-shabd",
+      "rev": "0e4e26e89049"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-anuswar-va-rasva-dirgha-niyam",
+      "slug": "marathi-vyakaran-anuswar-va-rasva-dirgha-niyam",
+      "rev": "5552067987b6"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-aupcharik-patra-magani-takrar",
+      "slug": "marathi-vyakaran-aupcharik-patra-magani-takrar",
+      "rev": "f2fb66c9f7f3"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-avyayibhav-tatpurush-samaas",
+      "slug": "marathi-vyakaran-avyayibhav-tatpurush-samaas",
+      "rev": "527ff7a03d5b"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-bhashache-alankar-upama-utpreksha-rupak",
+      "slug": "marathi-vyakaran-bhashache-alankar-upama-utpreksha-rupak",
+      "rev": "847c2a80878c"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-bhave-prayog-sankar-prayog",
+      "slug": "marathi-vyakaran-bhave-prayog-sankar-prayog",
+      "rev": "9d7428003ef9"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-dhatu-sadhite-krudante",
+      "slug": "marathi-vyakaran-dhatu-sadhite-krudante",
+      "rev": "08ec2d02d072"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-dvandva-bahuvrihi-samaas",
+      "slug": "marathi-vyakaran-dvandva-bahuvrihi-samaas",
+      "rev": "e0e6ab5f97f5"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-karmani-prayog-pradhan-shakyakarm",
+      "slug": "marathi-vyakaran-karmani-prayog-pradhan-shakyakarm",
+      "rev": "88f16228c650"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-kartari-prayog-sakarmak-akarmak",
+      "slug": "marathi-vyakaran-kartari-prayog-sakarmak-akarmak",
+      "rev": "980fbeba5cab"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-kavyaras-navaras-udaharane",
+      "slug": "marathi-vyakaran-kavyaras-navaras-udaharane",
+      "rev": "01851a4088b8"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-kriyapada-arth-swarth-ajnarth-vidhyarth",
+      "slug": "marathi-vyakaran-kriyapada-arth-swarth-ajnarth-vidhyarth",
+      "rev": "99db45bf2a23"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-kriyavisheshan-sthal-kal-riti-pariman",
+      "slug": "marathi-vyakaran-kriyavisheshan-sthal-kal-riti-pariman",
+      "rev": "1228c8a1d76d"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-mhani-nisarga-prani-shetkari",
+      "slug": "marathi-vyakaran-mhani-nisarga-prani-shetkari",
+      "rev": "928963553eb7"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-mhani-shishan-va-jnan",
+      "slug": "marathi-vyakaran-mhani-shishan-va-jnan",
+      "rev": "e73102cefdd6"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-mhani-swabhav-va-manus",
+      "slug": "marathi-vyakaran-mhani-swabhav-va-manus",
+      "rev": "6762ebf89f4d"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-mulakhat-lekhan-prashnavali-namuna",
+      "slug": "marathi-vyakaran-mulakhat-lekhan-prashnavali-namuna",
+      "rev": "bf8bf68e62ce"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-riti-kaal-va-sanketarth-kaal",
+      "slug": "marathi-vyakaran-riti-kaal-va-sanketarth-kaal",
+      "rev": "51024ddf0697"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-samvad-lekhan-marga-namune",
+      "slug": "marathi-vyakaran-samvad-lekhan-marga-namune",
+      "rev": "e86f37caec07"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-sanyukta-sahayyak-prayojak-kriyapade",
+      "slug": "marathi-vyakaran-sanyukta-sahayyak-prayojak-kriyapade",
+      "rev": "1e3085142aaf"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-shabd-samanya-roop-niyam",
+      "slug": "marathi-vyakaran-shabd-samanya-roop-niyam",
+      "rev": "b71f079fdf7b"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-shabdalankar-anupras-yamak-shlesh",
+      "slug": "marathi-vyakaran-shabdalankar-anupras-yamak-shlesh",
+      "rev": "acd3844db4c1"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-shabdashakti-abhidha-lakshana-vyanjana",
+      "slug": "marathi-vyakaran-shabdashakti-abhidha-lakshana-vyanjana",
+      "rev": "28c7270b9a2d"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-shabdasiddhi-tatsam-tadbhav-deshaj",
+      "slug": "marathi-vyakaran-shabdasiddhi-tatsam-tadbhav-deshaj",
+      "rev": "3a92f82db75a"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-swarsandhi-dirgha-gun-vriddhi-yan",
+      "slug": "marathi-vyakaran-swarsandhi-dirgha-gun-vriddhi-yan",
+      "rev": "d5598af16997"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-upasargaghatit-pratyayghatit-abhyast-shabd",
+      "slug": "marathi-vyakaran-upasargaghatit-pratyayghatit-abhyast-shabd",
+      "rev": "7a604b7d93d3"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-utara-lekhan-aakalan-marga",
+      "slug": "marathi-vyakaran-utara-lekhan-aakalan-marga",
+      "rev": "3ecb15648582"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-vakprachar-manvi-sharir-avayav",
+      "slug": "marathi-vyakaran-vakprachar-manvi-sharir-avayav",
+      "rev": "6fb00538196f"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-vakprachar-pariksha-vyavasaya",
+      "slug": "marathi-vyakaran-vakprachar-pariksha-vyavasaya",
+      "rev": "6bebf3428353"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-vakyapruthakkaran-uddeshya-vidheya",
+      "slug": "marathi-vyakaran-vakyapruthakkaran-uddeshya-vidheya",
+      "rev": "38d007471346"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-visheshan-gun-sankhya-sarvanamik-dhatusadhit",
+      "slug": "marathi-vyakaran-visheshan-gun-sankhya-sarvanamik-dhatusadhit",
+      "rev": "956f51dd66ae"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-vruttant-lekhan-va-bhashan-lekhan",
+      "slug": "marathi-vyakaran-vruttant-lekhan-va-bhashan-lekhan",
+      "rev": "16d5e78a5d8d"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-vrutte-aksharaganavrutte-matravrutte",
+      "slug": "marathi-vyakaran-vrutte-aksharaganavrutte-matravrutte",
+      "rev": "daee84477c22"
+    },
+    {
+      "folder": "posts/marathi-vyakaran-vyanjansandhi-visargasandhi-niyam",
+      "slug": "marathi-vyakaran-vyanjansandhi-visargasandhi-niyam",
+      "rev": "f4ebdb770354"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-aam-ki-chori-aur-hawa",
+      "slug": "mulla-nasruddin-aam-ki-chori-aur-hawa",
+      "rev": "ae26ab06cc94"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-ande-ka-vyapar",
+      "slug": "mulla-nasruddin-ande-ka-vyapar",
+      "rev": "3a48697d8ded"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-baarish-ki-barkat",
+      "slug": "mulla-nasruddin-baarish-ki-barkat",
+      "rev": "b058d3eda862"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-badshah-ko-anjeer",
+      "slug": "mulla-nasruddin-badshah-ko-anjeer",
+      "rev": "0eea20cc7438"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-be-naam-ka-khat",
+      "slug": "mulla-nasruddin-be-naam-ka-khat",
+      "rev": "699a75913313"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-bina-chori-wali-jooti",
+      "slug": "mulla-nasruddin-bina-chori-wali-jooti",
+      "rev": "b4a0869cdf56"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-chalees-saal-ki-umra",
+      "slug": "mulla-nasruddin-chalees-saal-ki-umra",
+      "rev": "05ca62939fe0"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-chashma-aur-sapna",
+      "slug": "mulla-nasruddin-chashma-aur-sapna",
+      "rev": "ec506d789b03"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-chhat-ki-prarthana",
+      "slug": "mulla-nasruddin-chhat-ki-prarthana",
+      "rev": "17b16af68261"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-dande-ka-sira",
+      "slug": "mulla-nasruddin-dande-ka-sira",
+      "rev": "e39de556d2c3"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-gadha-aur-ulta-sawar",
+      "slug": "mulla-nasruddin-gadha-aur-ulta-sawar",
+      "rev": "5503ebac2336"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-gadha-khone-ka-shukr",
+      "slug": "mulla-nasruddin-gadha-khone-ka-shukr",
+      "rev": "003fe7523080"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-gadhe-ka-anashan",
+      "slug": "mulla-nasruddin-gadhe-ka-anashan",
+      "rev": "e34e13951e36"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-gadhe-ka-anda",
+      "slug": "mulla-nasruddin-gadhe-ka-anda",
+      "rev": "41c859a8b3de"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-gadhe-ki-gawahi",
+      "slug": "mulla-nasruddin-gadhe-ki-gawahi",
+      "rev": "81a7fb7f2f40"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-gadhe-ko-padhana",
+      "slug": "mulla-nasruddin-gadhe-ko-padhana",
+      "rev": "22cd7a1da04a"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-gadhe-par-gehun-ka-bora",
+      "slug": "mulla-nasruddin-gadhe-par-gehun-ka-bora",
+      "rev": "7388d0f72ea5"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-garam-khichdi-aur-jale-haath",
+      "slug": "mulla-nasruddin-garam-khichdi-aur-jale-haath",
+      "rev": "07d0afb798a2"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-ghoda-aur-billi-ka-sauda",
+      "slug": "mulla-nasruddin-ghoda-aur-billi-ka-sauda",
+      "rev": "2e75c59f68ea"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-halwai-ki-khushboo",
+      "slug": "mulla-nasruddin-halwai-ki-khushboo",
+      "rev": "4c1c4e905c78"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-hare-chashme-wala-gadha",
+      "slug": "mulla-nasruddin-hare-chashme-wala-gadha",
+      "rev": "9f108c9e85a6"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-janaze-ki-jagaah",
+      "slug": "mulla-nasruddin-janaze-ki-jagaah",
+      "rev": "fe688afebfbb"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-jheel-mein-dahi",
+      "slug": "mulla-nasruddin-jheel-mein-dahi",
+      "rev": "3a8ec2415668"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-kaanton-ki-baad-aur-qarz",
+      "slug": "mulla-nasruddin-kaanton-ki-baad-aur-qarz",
+      "rev": "2eada5ae8545"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-kabutar-aur-baaz",
+      "slug": "mulla-nasruddin-kabutar-aur-baaz",
+      "rev": "4e5487980001"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-kale-kapde-aur-shok",
+      "slug": "mulla-nasruddin-kale-kapde-aur-shok",
+      "rev": "74b006d02b8f"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-khajoor-ki-guthliyan",
+      "slug": "mulla-nasruddin-khajoor-ki-guthliyan",
+      "rev": "ac4b4190182a"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-khamoshi-ki-shart",
+      "slug": "mulla-nasruddin-khamoshi-ki-shart",
+      "rev": "07af726e0407"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-kuein-se-nikala-chaand",
+      "slug": "mulla-nasruddin-kuein-se-nikala-chaand",
+      "rev": "f75eebdf001e"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-nayi-aur-rui-ki-kheti",
+      "slug": "mulla-nasruddin-nayi-aur-rui-ki-kheti",
+      "rev": "b44bcb60098b"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-nuskha-aur-kauwa",
+      "slug": "mulla-nasruddin-nuskha-aur-kauwa",
+      "rev": "00ec32af5a6a"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-oont-ke-pankh",
+      "slug": "mulla-nasruddin-oont-ke-pankh",
+      "rev": "1ef2d25ad91f"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-ooper-bula-kar-inkaar",
+      "slug": "mulla-nasruddin-ooper-bula-kar-inkaar",
+      "rev": "34d070a6a71b"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-pagdi-aur-padhne-ka-dikhawa",
+      "slug": "mulla-nasruddin-pagdi-aur-padhne-ka-dikhawa",
+      "rev": "c5a118a08aae"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-pahaad-aur-mulla",
+      "slug": "mulla-nasruddin-pahaad-aur-mulla",
+      "rev": "715b385dc3c3"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-ped-ki-chhaya-ka-sauda",
+      "slug": "mulla-nasruddin-ped-ki-chhaya-ka-sauda",
+      "rev": "432626650625"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-qazi-ki-pagdi-aur-gaay",
+      "slug": "mulla-nasruddin-qazi-ki-pagdi-aur-gaay",
+      "rev": "468b1eb86b30"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-raaste-ka-waqt",
+      "slug": "mulla-nasruddin-raaste-ka-waqt",
+      "rev": "892b2a9d11e0"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-raat-mein-laalten",
+      "slug": "mulla-nasruddin-raat-mein-laalten",
+      "rev": "ca7454b1e957"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-rassi-par-aata",
+      "slug": "mulla-nasruddin-rassi-par-aata",
+      "rev": "236a105c6a4b"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-razai-aur-jhagda",
+      "slug": "mulla-nasruddin-razai-aur-jhagda",
+      "rev": "1a27933018a5"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-shahi-haathi",
+      "slug": "mulla-nasruddin-shahi-haathi",
+      "rev": "77a6673ccf75"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-subah-ka-murga",
+      "slug": "mulla-nasruddin-subah-ka-murga",
+      "rev": "69422f1bb07d"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-teer-aur-nishana",
+      "slug": "mulla-nasruddin-teer-aur-nishana",
+      "rev": "9a2d67b5099c"
+    },
+    {
+      "folder": "posts/mulla-nasruddin-tota-aur-sochta-parinda",
+      "slug": "mulla-nasruddin-tota-aur-sochta-parinda",
+      "rev": "940bf74da08c"
+    },
+    {
+      "folder": "posts/panchatantra-aasmaan-gira-khargosh-ki-afwah",
+      "slug": "panchatantra-aasmaan-gira-khargosh-ki-afwah",
+      "rev": "5a43e35cf5be"
+    },
+    {
+      "folder": "posts/panchatantra-bagula-saap-aur-nevla",
+      "slug": "panchatantra-bagula-saap-aur-nevla",
+      "rev": "f9dc213ba6e8"
+    },
+    {
+      "folder": "posts/panchatantra-bandar-aur-rakshas-ka-talab",
+      "slug": "panchatantra-bandar-aur-rakshas-ka-talab",
+      "rev": "fcdfffbc4aac"
+    },
+    {
+      "folder": "posts/panchatantra-bharunda-do-sir-wala-pakshi",
+      "slug": "panchatantra-bharunda-do-sir-wala-pakshi",
+      "rev": "fcb44bc1140f"
+    },
+    {
+      "folder": "posts/panchatantra-bhediye-ke-gale-ki-haddi",
+      "slug": "panchatantra-bhediye-ke-gale-ki-haddi",
+      "rev": "1e6b055d77f3"
+    },
+    {
+      "folder": "posts/panchatantra-billi-ke-gale-mein-ghanti",
+      "slug": "panchatantra-billi-ke-gale-mein-ghanti",
+      "rev": "f69c661fb558"
+    },
+    {
+      "folder": "posts/panchatantra-bina-dil-aur-kaan-ka-gadha",
+      "slug": "panchatantra-bina-dil-aur-kaan-ka-gadha",
+      "rev": "ccdc1be389a6"
+    },
+    {
+      "folder": "posts/panchatantra-chaar-pandit-aur-sher",
+      "slug": "panchatantra-chaar-pandit-aur-sher",
+      "rev": "204673ff9f50"
+    },
+    {
+      "folder": "posts/panchatantra-chamgadad-ki-dohri-chaal",
+      "slug": "panchatantra-chamgadad-ki-dohri-chaal",
+      "rev": "37ef5453f9c5"
+    },
+    {
+      "folder": "posts/panchatantra-chatur-ghoda-aur-bhediya",
+      "slug": "panchatantra-chatur-ghoda-aur-bhediya",
+      "rev": "be890d698610"
+    },
+    {
+      "folder": "posts/panchatantra-chatur-hiran-aur-magarmach",
+      "slug": "panchatantra-chatur-hiran-aur-magarmach",
+      "rev": "0d427c856d76"
+    },
+    {
+      "folder": "posts/panchatantra-chatur-tota-aur-shikari",
+      "slug": "panchatantra-chatur-tota-aur-shikari",
+      "rev": "cd06c146eaec"
+    },
+    {
+      "folder": "posts/panchatantra-chuha-aur-billi-ki-dosti",
+      "slug": "panchatantra-chuha-aur-billi-ki-dosti",
+      "rev": "4cfc9278b50a"
+    },
+    {
+      "folder": "posts/panchatantra-dhobi-ka-gadha-aur-kutta",
+      "slug": "panchatantra-dhobi-ka-gadha-aur-kutta",
+      "rev": "290cb128d67c"
+    },
+    {
+      "folder": "posts/panchatantra-do-bhede-aur-lalchi-siyar",
+      "slug": "panchatantra-do-bhede-aur-lalchi-siyar",
+      "rev": "7f62599c6946"
+    },
+    {
+      "folder": "posts/panchatantra-do-mendhak-aur-sukh-gaya-talab",
+      "slug": "panchatantra-do-mendhak-aur-sukh-gaya-talab",
+      "rev": "8b1a93aa797d"
+    },
+    {
+      "folder": "posts/panchatantra-do-mitra-aur-bhalu",
+      "slug": "panchatantra-do-mitra-aur-bhalu",
+      "rev": "286fd48d0bdc"
+    },
+    {
+      "folder": "posts/panchatantra-do-tote-aur-satsang",
+      "slug": "panchatantra-do-tote-aur-satsang",
+      "rev": "9d6aa79afb7d"
+    },
+    {
+      "folder": "posts/panchatantra-do-udbilav-aur-siyar",
+      "slug": "panchatantra-do-udbilav-aur-siyar",
+      "rev": "53cc2bd770c6"
+    },
+    {
+      "folder": "posts/panchatantra-gane-wala-gadha-aur-siyar",
+      "slug": "panchatantra-gane-wala-gadha-aur-siyar",
+      "rev": "62b1c570c50c"
+    },
+    {
+      "folder": "posts/panchatantra-ghamandi-barahsinga-aur-seeng",
+      "slug": "panchatantra-ghamandi-barahsinga-aur-seeng",
+      "rev": "a9134e125312"
+    },
+    {
+      "folder": "posts/panchatantra-ghamandi-hathi-aur-cheenti",
+      "slug": "panchatantra-ghamandi-hathi-aur-cheenti",
+      "rev": "cb85c621c33e"
+    },
+    {
+      "folder": "posts/panchatantra-ghamandi-kauva-aur-morpankh",
+      "slug": "panchatantra-ghamandi-kauva-aur-morpankh",
+      "rev": "3e2f7d1e4ec2"
+    },
+    {
+      "folder": "posts/panchatantra-ghanti-wala-bandar",
+      "slug": "panchatantra-ghanti-wala-bandar",
+      "rev": "9890222dcc25"
+    },
+    {
+      "folder": "posts/panchatantra-hathi-aur-darzi-ki-sui",
+      "slug": "panchatantra-hathi-aur-darzi-ki-sui",
+      "rev": "dd75ec74cf1c"
+    },
+    {
+      "folder": "posts/panchatantra-hiranyaka-chuha-aur-sanyasi",
+      "slug": "panchatantra-hiranyaka-chuha-aur-sanyasi",
+      "rev": "8244cf189c67"
+    },
+    {
+      "folder": "posts/panchatantra-joon-aur-khatmal",
+      "slug": "panchatantra-joon-aur-khatmal",
+      "rev": "930e6bad9097"
+    },
+    {
+      "folder": "posts/panchatantra-kabootar-aur-baheliya-atithi",
+      "slug": "panchatantra-kabootar-aur-baheliya-atithi",
+      "rev": "76360292982b"
+    },
+    {
+      "folder": "posts/panchatantra-kabootar-aur-cheenti-ki-dosti",
+      "slug": "panchatantra-kabootar-aur-cheenti-ki-dosti",
+      "rev": "cc980839301e"
+    },
+    {
+      "folder": "posts/panchatantra-kala-saap-aur-cheentiyan",
+      "slug": "panchatantra-kala-saap-aur-cheentiyan",
+      "rev": "7991bda3370c"
+    },
+    {
+      "folder": "posts/panchatantra-koyal-aur-kauve-ka-ghonsla",
+      "slug": "panchatantra-koyal-aur-kauve-ka-ghonsla",
+      "rev": "52b2cf63a061"
+    },
+    {
+      "folder": "posts/panchatantra-kshudra-siyar-aur-boodha-hathi",
+      "slug": "panchatantra-kshudra-siyar-aur-boodha-hathi",
+      "rev": "20e6b30acafb"
+    },
+    {
+      "folder": "posts/panchatantra-kutta-aur-bhediya-ki-mulakat",
+      "slug": "panchatantra-kutta-aur-bhediya-ki-mulakat",
+      "rev": "570322b7ea2b"
+    },
+    {
+      "folder": "posts/panchatantra-lalchi-siyar-aur-dhanush",
+      "slug": "panchatantra-lalchi-siyar-aur-dhanush",
+      "rev": "5309e1fe8efc"
+    },
+    {
+      "folder": "posts/panchatantra-lomdi-aur-bagule-ki-dawat",
+      "slug": "panchatantra-lomdi-aur-bagule-ki-dawat",
+      "rev": "63409c63f1ab"
+    },
+    {
+      "folder": "posts/panchatantra-lomdi-aur-kauve-ki-roti",
+      "slug": "panchatantra-lomdi-aur-kauve-ki-roti",
+      "rev": "2b98ffcb3297"
+    },
+    {
+      "folder": "posts/panchatantra-machhuara-aur-chhoti-machhli",
+      "slug": "panchatantra-machhuara-aur-chhoti-machhli",
+      "rev": "36bdff8de5c7"
+    },
+    {
+      "folder": "posts/panchatantra-oont-aur-malik-ka-tambu",
+      "slug": "panchatantra-oont-aur-malik-ka-tambu",
+      "rev": "cdf1f03f6ac9"
+    },
+    {
+      "folder": "posts/panchatantra-raja-aur-murkh-bandar-sevak",
+      "slug": "panchatantra-raja-aur-murkh-bandar-sevak",
+      "rev": "7a04227d85d8"
+    },
+    {
+      "folder": "posts/panchatantra-shahad-ki-ek-boond",
+      "slug": "panchatantra-shahad-ki-ek-boond",
+      "rev": "5b81a3c1c7e9"
+    },
+    {
+      "folder": "posts/panchatantra-shahar-aur-jungle-ka-chuha",
+      "slug": "panchatantra-shahar-aur-jungle-ka-chuha",
+      "rev": "c3cc27165d24"
+    },
+    {
+      "folder": "posts/panchatantra-sher-aur-char-bhedon-ki-ekta",
+      "slug": "panchatantra-sher-aur-char-bhedon-ki-ekta",
+      "rev": "f04e3035e6fd"
+    },
+    {
+      "folder": "posts/panchatantra-sher-aur-nanha-machhar",
+      "slug": "panchatantra-sher-aur-nanha-machhar",
+      "rev": "3a62b0d540a0"
+    },
+    {
+      "folder": "posts/panchatantra-sherni-aur-siyar-ka-bachcha",
+      "slug": "panchatantra-sherni-aur-siyar-ka-bachcha",
+      "rev": "18beca129427"
+    },
+    {
+      "folder": "posts/panchatantra-sindhuka-pakshi-aur-shikari",
+      "slug": "panchatantra-sindhuka-pakshi-aur-shikari",
+      "rev": "dc367267fd78"
+    },
+    {
+      "folder": "posts/tenali-raman-aakhiri-muskaan",
+      "slug": "tenali-raman-aakhiri-muskaan",
+      "rev": "88c7d6b247a6"
+    },
+    {
+      "folder": "posts/tenali-raman-aalsi-chowkidar",
+      "slug": "tenali-raman-aalsi-chowkidar",
+      "rev": "392ccd769d07"
+    },
+    {
+      "folder": "posts/tenali-raman-baadal-aur-barish",
+      "slug": "tenali-raman-baadal-aur-barish",
+      "rev": "6c5f54bce8bc"
+    },
+    {
+      "folder": "posts/tenali-raman-bazaar-ki-tula",
+      "slug": "tenali-raman-bazaar-ki-tula",
+      "rev": "625ffe6c60cc"
+    },
+    {
+      "folder": "posts/tenali-raman-bhaagti-hui-chhaya",
+      "slug": "tenali-raman-bhaagti-hui-chhaya",
+      "rev": "4e34f1409486"
+    },
+    {
+      "folder": "posts/tenali-raman-bheed-mein-sacha-mitra",
+      "slug": "tenali-raman-bheed-mein-sacha-mitra",
+      "rev": "41266fd03b17"
+    },
+    {
+      "folder": "posts/tenali-raman-bina-aankhon-ka-khat",
+      "slug": "tenali-raman-bina-aankhon-ka-khat",
+      "rev": "22ab7c1142a3"
+    },
+    {
+      "folder": "posts/tenali-raman-bolne-wala-tota",
+      "slug": "tenali-raman-bolne-wala-tota",
+      "rev": "796ad4f6ba33"
+    },
+    {
+      "folder": "posts/tenali-raman-chammach-ka-khel",
+      "slug": "tenali-raman-chammach-ka-khel",
+      "rev": "331dd09380e7"
+    },
+    {
+      "folder": "posts/tenali-raman-chatur-maharaj-ka-mukut",
+      "slug": "tenali-raman-chatur-maharaj-ka-mukut",
+      "rev": "f283844ce1eb"
+    },
+    {
+      "folder": "posts/tenali-raman-chitra-mein-chhupi-baat",
+      "slug": "tenali-raman-chitra-mein-chhupi-baat",
+      "rev": "6a673d4e5de0"
+    },
+    {
+      "folder": "posts/tenali-raman-do-bhashaon-ka-shabd",
+      "slug": "tenali-raman-do-bhashaon-ka-shabd",
+      "rev": "ea4d79b231a9"
+    },
+    {
+      "folder": "posts/tenali-raman-do-jodiyon-jootiyan",
+      "slug": "tenali-raman-do-jodiyon-jootiyan",
+      "rev": "4166b8f1e900"
+    },
+    {
+      "folder": "posts/tenali-raman-ek-din-ka-raja",
+      "slug": "tenali-raman-ek-din-ka-raja",
+      "rev": "c148f8dc9426"
+    },
+    {
+      "folder": "posts/tenali-raman-ghadial-ki-guhaar",
+      "slug": "tenali-raman-ghadial-ki-guhaar",
+      "rev": "26ec60d3c536"
+    },
+    {
+      "folder": "posts/tenali-raman-ghane-jungle-ki-shart",
+      "slug": "tenali-raman-ghane-jungle-ki-shart",
+      "rev": "1362c262be35"
+    },
+    {
+      "folder": "posts/tenali-raman-haldi-se-rang-ki-parakh",
+      "slug": "tenali-raman-haldi-se-rang-ki-parakh",
+      "rev": "65c2e61e8e63"
+    },
+    {
+      "folder": "posts/tenali-raman-hawa-ki-keemat",
+      "slug": "tenali-raman-hawa-ki-keemat",
+      "rev": "756da947afde"
+    },
+    {
+      "folder": "posts/tenali-raman-jhoothi-afwah-ka-jaal",
+      "slug": "tenali-raman-jhoothi-afwah-ka-jaal",
+      "rev": "47551cee608a"
+    },
+    {
+      "folder": "posts/tenali-raman-kaagaz-ki-naav",
+      "slug": "tenali-raman-kaagaz-ki-naav",
+      "rev": "d9bed3722926"
+    },
+    {
+      "folder": "posts/tenali-raman-kachre-se-khad",
+      "slug": "tenali-raman-kachre-se-khad",
+      "rev": "6bfa9a7d36cb"
+    },
+    {
+      "folder": "posts/tenali-raman-kathputli-ka-tamasha",
+      "slug": "tenali-raman-kathputli-ka-tamasha",
+      "rev": "679da829b7f2"
+    },
+    {
+      "folder": "posts/tenali-raman-kavi-ki-gaay",
+      "slug": "tenali-raman-kavi-ki-gaay",
+      "rev": "c5bdb52c9c03"
+    },
+    {
+      "folder": "posts/tenali-raman-khatte-dahi-ka-rahasya",
+      "slug": "tenali-raman-khatte-dahi-ka-rahasya",
+      "rev": "9988a5a6f70f"
+    },
+    {
+      "folder": "posts/tenali-raman-khet-sinchne-wale-chor",
+      "slug": "tenali-raman-khet-sinchne-wale-chor",
+      "rev": "7ca2a2a16397"
+    },
+    {
+      "folder": "posts/tenali-raman-lalchi-pandit-ki-bhookh",
+      "slug": "tenali-raman-lalchi-pandit-ki-bhookh",
+      "rev": "35166281f535"
+    },
+    {
+      "folder": "posts/tenali-raman-makhmal-ka-gadda",
+      "slug": "tenali-raman-makhmal-ka-gadda",
+      "rev": "c5e5e4af3331"
+    },
+    {
+      "folder": "posts/tenali-raman-mehmaan-ki-gaanth",
+      "slug": "tenali-raman-mehmaan-ki-gaanth",
+      "rev": "f62d0e61031c"
+    },
+    {
+      "folder": "posts/tenali-raman-mitti-ka-haathi",
+      "slug": "tenali-raman-mitti-ka-haathi",
+      "rev": "26fd056e8b25"
+    },
+    {
+      "folder": "posts/tenali-raman-paanch-laddoo-ka-hisaab",
+      "slug": "tenali-raman-paanch-laddoo-ka-hisaab",
+      "rev": "3ea0e5dde068"
+    },
+    {
+      "folder": "posts/tenali-raman-padosi-ka-dhol",
+      "slug": "tenali-raman-padosi-ka-dhol",
+      "rev": "dfa82f4ddbca"
+    },
+    {
+      "folder": "posts/tenali-raman-patra-mein-chhipa-karz",
+      "slug": "tenali-raman-patra-mein-chhipa-karz",
+      "rev": "cccda2dd3730"
+    },
+    {
+      "folder": "posts/tenali-raman-ped-ke-patte",
+      "slug": "tenali-raman-ped-ke-patte",
+      "rev": "c80638b5d24c"
+    },
+    {
+      "folder": "posts/tenali-raman-raat-ki-pahredari",
+      "slug": "tenali-raman-raat-ki-pahredari",
+      "rev": "780571b43eea"
+    },
+    {
+      "folder": "posts/tenali-raman-raja-ki-sardee",
+      "slug": "tenali-raman-raja-ki-sardee",
+      "rev": "ef2899e7cf08"
+    },
+    {
+      "folder": "posts/tenali-raman-rajguru-ki-daadhi",
+      "slug": "tenali-raman-rajguru-ki-daadhi",
+      "rev": "1e672e2c51ae"
+    },
+    {
+      "folder": "posts/tenali-raman-sabse-meetha-paani",
+      "slug": "tenali-raman-sabse-meetha-paani",
+      "rev": "a4245ce40b95"
+    },
+    {
+      "folder": "posts/tenali-raman-sadak-ke-patthar",
+      "slug": "tenali-raman-sadak-ke-patthar",
+      "rev": "28a9af3cecff"
+    },
+    {
+      "folder": "posts/tenali-raman-sangeet-ki-pariksha",
+      "slug": "tenali-raman-sangeet-ki-pariksha",
+      "rev": "0a4db82d1df4"
+    },
+    {
+      "folder": "posts/tenali-raman-shatranj-ki-chaal",
+      "slug": "tenali-raman-shatranj-ki-chaal",
+      "rev": "c69c351f9cf5"
+    },
+    {
+      "folder": "posts/tenali-raman-sonaar-ka-heera",
+      "slug": "tenali-raman-sonaar-ka-heera",
+      "rev": "acc5fdb090db"
+    },
+    {
+      "folder": "posts/tenali-raman-taak-par-diya",
+      "slug": "tenali-raman-taak-par-diya",
+      "rev": "07dbe42f419a"
+    },
+    {
+      "folder": "posts/tenali-raman-tatacharya-ka-hathi",
+      "slug": "tenali-raman-tatacharya-ka-hathi",
+      "rev": "1c712f099146"
+    },
+    {
+      "folder": "posts/tenali-raman-teekhi-mirch-ka-sharbat",
+      "slug": "tenali-raman-teekhi-mirch-ka-sharbat",
+      "rev": "61f9e544a1b9"
+    },
+    {
+      "folder": "posts/tenali-raman-ziddi-oont-ka-safar",
+      "slug": "tenali-raman-ziddi-oont-ka-safar",
+      "rev": "006d092092f0"
     }
   ]
 }
