@@ -1,0 +1,25 @@
+{
+  "done": [
+    "akbar-birbal-khichdi-ki-kahani",
+    "akbar-birbal-kauve-ki-ginti",
+    "tenali-raman-billiyon-aur-doodh-ki-kahani"
+  ],
+  "batch_history": [
+    {
+      "date": "2026-12-30T10:46:24",
+      "slugs": [
+        "akbar-birbal-khichdi-ki-kahani",
+        "akbar-birbal-kauve-ki-ginti",
+        "tenali-raman-billiyon-aur-doodh-ki-kahani"
+      ]
+    },
+    {
+      "date": "2026-12-30T10:46:38",
+      "slugs": [
+        "akbar-birbal-khichdi-ki-kahani",
+        "akbar-birbal-kauve-ki-ginti",
+        "tenali-raman-billiyon-aur-doodh-ki-kahani"
+      ]
+    }
+  ]
+}
